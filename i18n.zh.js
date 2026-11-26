@@ -762,8 +762,20 @@ window.I18N_ZH = {
     "固定的共用螢幕會依誰在接近、從多遠接近，改變它的資訊密度與存取權限，而不是對所有人都用同一種狀態。",
   "Give shared Zebra kiosks and wall terminals a large glanceable state at a distance and a detailed, identity-confirmed control set up close, with every identity switch explicit and reversible.":
     "給共用的 Zebra 服務機與壁面終端一個遠看就懂的大型狀態，以及近看才出現、經身分確認的詳細控制組，而且每一次身分切換都要明確且可還原。",
-  "An existing switch or grip carries the full interface, replacing menu depth.":
-    "原本就有的一顆撥桿或一支握把，扛下了整個介面，取代層層選單。",
+  "A 400 g scanner combines one-hand controls, wide laser coverage and a scan-to-inspect workflow for mobile reverse engineering.":
+    "一支 400 克的掃描器，把單手操作鍵、大範圍雷射涵蓋，和掃完就能檢視的流程放在一起，給行動式逆向工程用。",
+  "An exposed CD transport becomes a tactile performance surface with cue, jog, varispeed and digital output.":
+    "外露的 CD 轉盤成了可以動手演奏的操作面：切點、搓盤、變速，還有數位輸出。",
+  "A track-focused EV concept uses steering, instrument, seat and harness cues to organize a physical cockpit without a working infotainment system.":
+    "一輛主打賽道的電動概念車，用方向盤、儀表、座椅和安全帶的線索來組織實體座艙；車上沒有能運作的娛樂系統。",
+  "An open-ear clip combines a spring bridge, small case and companion settings, with hands-on testing revealing fit and left-right onboarding tradeoffs.":
+    "一款開放式耳夾，由彈性連接橋、小巧充電盒和手機設定組成；實測揭露了佩戴貼合度，以及左右耳辨識上的取捨。",
+  "A step-through commuter e-bike links handlebar control, automatic shifting, removable power and modular load carrying.":
+    "一台低跨點的通勤電動自行車，把車把操作、自動變速、可卸電池和模組化載物串在一起。",
+  "A handheld computer with a three-camera head, thumb keys and a docking system, built so the optics, controls and fleet accessories work as one task loop.":
+    "一台手持電腦，三鏡頭讀取頭、拇指按鍵與充電座整合在一起；讀取光學、操作鍵和機群配件，被設計成同一個作業流程。",
+  "An existing switch, grip or dedicated key field carries the full interface, replacing menu depth.":
+    "原本就有的撥桿、握把，或一整區專用按鍵，扛下了整個介面，取代層層選單。",
   "Give a Zebra handheld's major mode changes a dedicated physical switch position, and ring its carry handle or grip with the controls a worker reaches for first — so lifting the device out of a holster is already most of the setup, without a menu to navigate.":
     "給 Zebra 手持機的主要模式切換一個專屬的實體撥桿位置，並把作業員最先會去摸的控制件環繞在提把或握把上 —— 讓把裝置從槍套抽出來這個動作，本身就完成了大部分的設定，不必再進選單。",
 
@@ -988,16 +1000,16 @@ window.I18N_ZH = {
     "<strong>貼著身體的那一塊，和承重的那一塊，現在是分開設計的兩個零件。</strong>",
 
   /* ---- limits (the caveat line under each theme) ----------------------- */
-  "Nine of thirteen are consumer or automotive, where a physical control is also a premium cue — some of this may be priced rather than reasoned.":
-    "十三個裡有九個是消費性或汽車產品，在那裡一顆實體控制件同時也是高級感的來源 —— 其中有些恐怕是定價考量，不是設計推論。",
+  "Thirteen of nineteen are consumer or automotive, where a physical control is also a premium cue — some of this may be priced rather than reasoned.":
+    "十九個裡有十三個是消費性或汽車產品，在那裡一顆實體控制件同時也是高級感的來源 —— 其中有些恐怕是定價考量，不是設計推論。",
   "The three-reader split is our reading, not one any report draws. And none of them tests whether a cue is actually read correctly under workload.":
     "三種讀者的分法是我們自己的解讀，沒有任何一篇報告這樣分。而且沒有一篇測過：在工作壓力下，這個提示到底有沒有被正確讀懂。",
   "Eleven of thirteen are worn by choice for an hour or two. Nothing here is measured over a full shift, including the claim that geometry beats weight.":
     "十三個裡有十一個是自己願意戴、戴一兩個小時的產品。這裡沒有任何一項是用完整一個班次量出來的，包括「幾何比重量重要」這個說法。",
   "Defined service bays are category baseline for rugged and conferencing hardware, not a change — and EU repair law requires none of this to be visible.":
     "明確的維修艙在強固型與會議硬體這兩個品類本來就是基本盤，不是變化 —— 而且歐盟維修法規也沒有要求這些東西必須看得見。",
-  "Only three of the ten genuinely publish anything. The rest are proprietary mounts the maker alone supplies, which is an accessory business and decades old.":
-    "十個裡只有三個真的公開了規格。其餘都是只有原廠供應的專屬支架，那是配件生意，而且已經做了幾十年。",
+  "Only four of the fourteen genuinely publish anything. The rest are proprietary mounts the maker alone supplies, which is an accessory business and decades old.":
+    "十四個裡只有四個真的公開了規格。其餘都是只有原廠供應的專屬支架，那是配件生意，而且已經做了幾十年。",
 
   /* ---- cases that do NOT support a theme ------------------------------- */
   "Exterior identity, proportion and a rear light signature. No interaction, service or posture argument.":
@@ -1541,8 +1553,8 @@ window.I18N_ZH = {
   "An outward-facing LED signals image capture — the cue is aimed at the person opposite, not the wearer. Weaker than Ring's moulded boundary or Meta's deleted camera: this one is electronic, so firmware still owns it.":
     "一顆朝外的 LED 指出正在拍攝 —— 這個提示是給對面的人看的，不是給配戴者。它比 Ring 模出來的界線或 Meta 整個拿掉相機都弱：這一個是電子的，韌體還握著它。",
 
-  "Twelve of fourteen are worn by choice for an hour or two. Nothing here is measured over a full shift, including the claim that geometry beats weight.":
-    "十四個案例裡有十二個，是人自己願意戴上一兩個小時的產品。這裡沒有任何一項是量滿一整個班的，包括「幾何比重量重要」這個說法本身。",
+  "Thirteen of fifteen are worn by choice for an hour or two. Nothing here is measured over a full shift, including the claim that geometry beats weight.":
+    "十五個案例裡有十三個，是人自己願意戴上一兩個小時的產品。這裡沒有任何一項是量滿一整個班的，包括「幾何比重量重要」這個說法本身。",
 
   /* ---- W44/W45 遺留的缺譯，這次一併補完 ---------------------------------- */
 

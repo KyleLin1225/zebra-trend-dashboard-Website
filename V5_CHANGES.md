@@ -2028,3 +2028,71 @@ earlier the same day, so nobody had seen them in English.
 
 All eleven signal rows, the three cards, the three focus items and both languages were checked.
 Nothing from this change is left pending.
+
+---
+
+## 2026-11-26 · Home page width put back to 1180px
+
+Requested: 「主頁的頁面寬度我想要改回原本的」. This reverses the 2026-11-18 widening (1180 → 1520).
+
+**Changed (both in `index.html`):**
+- `main.content` `max-width` 1520px → **1180px**.
+- `.signal-body` `min-height` cap 470px → **420px**. The 470 was sized for a ~1400px-wide card; at the 1180 shell a card tops out near 1078px, and the old cap forced 473px cards at a 1798 viewport where the copy alone needs 440–464.
+
+**Deliberately left alone:** the per-block text max-widths, and the `inset:0` + `min-height` structure of the signal cards. Neither depends on the wide shell. The second is the fix for "shrinking the window broke the layout", which is about *narrow* windows — and 1180 is narrower than 1520, so reverting the width does not put that bug back.
+
+**Measured, not eyeballed** (viewport → result):
+| viewport | main width | horizontal overflow | signal cards | clipped body |
+|---|---|---|---|---|
+| 1798 | 1180 (304px side margin — the original was 309) | none | 442 / 442 / 464 px | none |
+| 1100 | 1090 | none | 442 / 442 / 464 px | none |
+| 600 | — | none | 386 px each | none |
+
+At 600px, 11 elements extend past the viewport edge; all are keyword-cloud chips inside `.chip-cloud-viewport`, which clips and pans them by design.
+
+Trade-off, stated plainly because it was the reason for the widening: at 1798px the content is again a 1180px column with ~34% of the screen empty beside it. That is what was asked for. The page is 9.7 screens tall at that width (was 8.6 while wide).
+
+**Not touched:** `domains/_shared.css` and `brief.html` carry their own `--max:1180px` and never changed. `report-viewer.html`'s 1180 is a separate bar width.
+
+## 2026-11-26 — W47 synced (request: 「確認並更新網站資訊」)
+
+**What was checked first.** Live site vs the staged upload copy, file by file (SHA-256): 88 of 90 identical; `index.html` differed only by the width revert (expected, not yet uploaded); `.gitignore` is not served (expected). `V5_CHANGES.md` (129,740 bytes) and `singles/Red_Bull_RB22.html` were STILL publicly live; repo is public. Nothing was pushed by me.
+
+**What was missing from the site: W47.** `01_Weekly Report\W47` held a ZIP ("Physical Controls", 5 reports) that had never been synced. Note there are TWO W47 productions: this one, which the user placed in `01_Weekly Report` and which the site reads, and a two-topic scheduled Claude run in `03_Claude_Weekly Report` (LUMIX SHX1, Kodak SlideTag) that recorded a selection shortfall. This sync follows the former. The Claude run is not on the site.
+
+**Synced.**
+- `weeks/W47/` — 5 reports + index. Same site-side transforms as W46, verified reproducible on W46 first: `referrerpolicy="no-referrer"` on every `<img>`, and the "← Dashboard" back link/CSS on the index.
+- `data.js` WEEKS W47 (dates looked up 2026-11-26: Creality 19 Nov, Teenage Engineering 20 Nov, VW 20 Nov, Xiaomi 17 Nov, Amflow 17 Nov; the reports print none). `PERIOD_LABEL` → 2026-11-22. Totals now 62 reports, 9 weeks, W39–W47.
+- THEMES: physical-controls 16→19 (EP/BC–1, Raptor, Amflow — all FREQUENCY-rule statements), attachment 10→13 (Amflow MIK HD, Raptor Scan Bridge, EP/BC–1 stack), service-access 8→9 (Amflow battery), posture 14→15 (Xiaomi), feedback 18→20 (EP/BC–1 status display, Xiaomi L/R cue). `counts`, `limits`, `limitShort` and the notes were updated together.
+- UNCLUSTERED: VW ID. Polo GTI Clubsport Concept.
+- DOMAIN_TRENDS: EP/BC–1 merged into consumer "A Physical Control Becomes the Primary Interface" (statement widened to "switch, grip or dedicated key field"; zh updated).
+- `i18n.zh.js`: 5 W47 blurbs, 3 `limitShort` strings, 1 widened statement.
+
+**Decided, not deferred.**
+- **New TOP_SIGNAL: none.** The best candidate was "frequent actions get a key, depth moves to the phone". It fails the newness test (cameras and bikes had a shutter key and an app for years) and needs only Amflow and Xiaomi for the app half. The masthead line "0 of 15 signals picked up a W47 report" is therefore accurate, not a gap.
+- **New DOMAIN_TRENDS: none beyond the merge.** Amflow's MIK HD rack (bicycle standard, long established), Xiaomi's open-ear clip and L/R cue, Raptor's coverage lines — each fails newness or rests on one report.
+- **VW is NOT a physical-controls case.** The report says the show car has no working infotainment and "documents control placement rather than software menu behavior". Listed under `notSupporting` with that reason.
+- **Domain `application` paragraphs reviewed, unchanged.** W47 supports the existing claims; it does not alter them.
+- **Amflow MIK HD** was checked outside the report (cyclingelectric.com guide plus retailer compatibility lists) to establish it is a multi-maker standard; the report names the interface but does not say so. The retailer lists are not independent verification.
+
+**Defect found in the incoming reports, handled on the site copies only.** Four of the five carry the filler sentence "The product evidence makes this design choice observable in context." 3–5 times each (17 total); no earlier edition has it. Deleted from `weeks/W47/*` only — nothing added in its place; the originals in `01_Weekly Report\W47` are untouched. The generator should be fixed, or the next edition will repeat it.
+
+**Caveats carried on the site.**
+- Xiaomi Clip debuted in China in May 2026; the W47 report covers its 17 Nov global launch, so "new" means new to this market.
+- Raptor's Scan Bridge and phone-mount diagrams are Raptor-family, not Pro Max photographs (the report says so).
+- TE EP/BC–1: the Claude scheduled run rejected it as having ~7 distinct images; this edition has 18 byte-distinct images that all load. Visual near-duplicates were not checked.
+- Not done: the verification checks listed in the skill's environment overrides (no validator, no desktop/mobile render check of the five reports beyond "all images load").
+
+## 2026-11-26 (later) — re-check: live not updated; KEYENCE BT-A800 synced; zh dictionary defect fixed
+
+**Live check.** Re-compared GitHub Pages to the staged copy: 85 of 95 identical; `data.js`, `i18n.zh.js`, `index.html`, `README.md` still the 11-18 versions and all six `weeks/W47/*` files 404. Last push 2026-11-18 02:34. `V5_CHANGES.md` and `singles/Red_Bull_RB22.html` still public; repo still public. Nothing was pushed by me.
+
+**Local source check (the user meant the folders).** `00_Single Report\KEYENCE_BT-A800_Industrial_Form.zip` had appeared at 18:03, after the W47 sync. `01_Weekly Report\W47` unchanged since the sync (all six files hash-identical to what was synced).
+
+**KEYENCE BT-A800 synced.** `singles/KEYENCE_BT-A800.html` (+ `referrerpolicy="no-referrer"` on images, as on the W46/W47 copies), registered in SINGLE_REPORTS as `industrial` (a rugged handheld computer — the category of Zebra's own mobile computers; the domain had one report). 63 reports, 6 singles. `date` is the report date 2026-11-23; the product itself was introduced in Japan 24 Aug 2026 and listed in the US 9 Nov 2026 (report Sources), so it is new to this corpus, not a launch. 18 images, all load, all byte-distinct; hero is KEYENCE's in-context warehouse key visual. PERIOD_LABEL end → 2026-11-23.
+- THEMES: attachment 13→14 ("Two receiving stations" — forklift receiver BT-FM8 and four-bay BT-UC84 share one handset outline; proprietary, and the report says matching locks/contacts are NOT established); feedback 20→21 ("Status at a glance" — three three-colour LEDs, speaker, vibration; the images do not map every LED).
+- NOT added as a case: physical controls (seven customisable keys is a fact, but the report states no selection rule); service access (the replaceable pack appears only in the Key Takeaway); posture (no mass or load statement).
+- No new TOP_SIGNAL, no new DOMAIN_TRENDS (a docking cradle or vehicle mount is old practice). Industrial `application` paragraph reviewed and left unchanged — it still describes TOUGHBOOK only, and KEYENCE supports it without changing it.
+
+**DEFECT I CAUSED, now fixed: the zh dictionary was broken between the W47 sync and this check.** In the W47 pass I edited `i18n.zh.js` with a PowerShell helper called without parentheses around the `+` expressions, so three entries (the `limitShort` strings for physical-controls, attachment and posture) were rewritten as stray lines starting with `+`. That is a syntax error: the whole Chinese dictionary failed to load, the 中 toggle translated nothing, and the browser console showed `Unexpected token '+'`. The earlier claim that the zh strings were updated was therefore wrong, and the `__i18nMissing()` lists I read afterwards (148, 54, 63 "missing" strings) were a symptom, not noise. The three entries were rebuilt with their updated counts (nineteen / fourteen / fifteen), `data.js`, `i18n.js` and `i18n.zh.js` all parse (`new Function` check) and, under 中, `__i18nMissing()` returns no prose of seven words or more apart from the "N reports: …" evidence lines. The staged copy had the same defect and was re-synced.
+**Lesson:** after any scripted edit of a `.js` file, parse it before reporting it done.

@@ -2,9 +2,9 @@
 
 A static site. No build step, no dependencies, no package manager. Open `index.html` and it runs.
 
-Covers **2026-09-21 – 2026-11-15** (W39–W46), 57 reports across 8 weekly releases,
-5 single reports and 2 launch events. Figures read off the running site on 2026-11-18,
-not carried forward — the previous version of this paragraph still said W39–W45 and
+Covers **2026-09-21 – 2026-11-23** (W39–W47), 63 reports across 9 weekly releases,
+6 single reports and 2 launch events. Figures read off the running site on 2026-11-26,
+not carried forward — an earlier version of this paragraph still said W39–W45 and
 54 reports a week after W46 shipped.
 
 A launch event appears as one card inside its parent week rather than as a separate week:

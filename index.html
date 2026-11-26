@@ -105,7 +105,13 @@ body.sidebar-collapsed .topbar-inner{padding-left:66px}
    text now carries its own max-width (see `.detail`, `.sig-limit`, `.period-narrative p`), so the
    extra space goes to the grids — domain tiles, the report feed, the aesthetic galleries — which
    get more columns per row and therefore make the page shorter as well as wider. */
-main.content{padding:44px 24px 100px;max-width:1520px;margin:auto}
+/* REVERTED 2026-11-26, 1520 → 1180, at the user's request (「主頁的頁面寬度我想要改回原本的」).
+   Only the width cap is put back. The things built to make the wide shell work are left in place
+   on purpose, because none of them depends on it: the per-block text max-widths still keep prose
+   at a readable measure, and the signal cards still cover themselves with the picture
+   (`inset:0` + a min-height) rather than a fixed band, which is what stopped the layout breaking
+   when the window was narrowed — that fix is about narrow windows, and 1180 is narrower than 1520. */
+main.content{padding:44px 24px 100px;max-width:1180px;margin:auto}
 .reveal-init{opacity:0;transform:translateY(22px)}
 .reveal-in{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
 
@@ -645,7 +651,11 @@ main.content{padding:44px 24px 100px;max-width:1520px;margin:auto}
 /* min-height, never height. The clamp sets the card's resting size — which is what keeps the hero
    crop near 3.1 on a desktop — but the body is allowed to grow past it when the copy needs the
    room, instead of overflowing it. */
-.signal-body{position:relative;z-index:1;min-height:clamp(330px,31vw,470px);display:flex;flex-direction:column;justify-content:flex-end;padding:26px 32px 24px}
+/* min-height cap 470 → 420 on 2026-11-26 with the shell going back to 1180. The 470 was sized for a
+   1520 shell (card ~1400px wide); at 1180 the card tops out near 1078px, and measured at a 1798
+   viewport the old cap forced 473px cards where the copy alone needs 440–464. 420 stays under what
+   the content needs, so it only ever acts as a floor and never adds empty height. */
+.signal-body{position:relative;z-index:1;min-height:clamp(330px,31vw,420px);display:flex;flex-direction:column;justify-content:flex-end;padding:26px 32px 24px}
 .signal .eyebrow{display:flex;align-items:center;gap:8px}
 .signal h2{font-size:clamp(21px,2.6vw,28px);line-height:1.2;letter-spacing:-.02em;margin:10px 0 11px;max-width:800px;font-weight:720}
 .signal h2 strong{color:var(--accent);font-weight:780}
