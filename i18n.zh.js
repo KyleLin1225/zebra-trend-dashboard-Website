@@ -796,6 +796,41 @@ window.I18N_ZH = {
     "這支摺疊機從口袋手機變成寬螢幕工作空間，靠鉸鏈結構、跨裝置的應用接續，以及選配的相機與手寫筆配件，把單一行動裝置延伸到更多工作。",
   "Boomy packages movement, vision, voice and an open programming path in a compact robot, with visible safety, battery and I/O details that make the hardware ecosystem part of the experience.":
     "Boomy 把移動、視覺、語音和開放的程式路徑裝進一台小型機器人，看得見的安全、電池與 I/O 細節，讓硬體生態成為體驗的一部分。",
+  "Controls at the grip":
+    "握把上的控制鍵",
+
+  "A flip-up screen plus a front window":
+    "翻起的主螢幕，加一面朝外的小窗",
+
+  "Bring pointer travel under the hand":
+    "讓游標移動回到手底下",
+
+  "Four sides to hold, not one":
+    "四個面都能握，不只一個",
+
+  "Let the halves find the hands":
+    "讓兩半鍵盤去找手的位置",
+
+  "Optics that attach in front of the lens":
+    "夾在鏡頭前面的光學模組",
+
+  "Show what a key means now":
+    "顯示按鍵現在代表什麼",
+
+  "Status at a glance":
+    "狀態一眼就看得到",
+
+  "Ports and stop together":
+    "接口和急停放在一起",
+
+  "A show car with no working infotainment, so its cockpit cannot show which actions were kept physical. What the report does evidence is red used to mark the tow point, harness and grip edges — colour naming where a hand or a recovery action goes.":
+    "這是一台沒有可運作資訊娛樂系統的展示車，所以它的座艙看不出哪些操作被保留成實體。報告真正有證據支持的，是用紅色標出拖車點、安全帶和握把邊緣 —— 用顏色指出手該放哪裡、救援動作該做什麼。",
+
+  "Its analytical cards cover a closed illuminated face, flat-floor packaging, a charging tray and an icon-tile home screen. The press-versus-read split it is framed around sits in the Key Takeaway and the apply cards, which cannot be cited, and the report itself calls keeping buttons settled practice.":
+    "它的分析卡談的是封閉式發光車臉、平坦地板的配置、充電托盤和圖示磚的主畫面。整份報告圍繞的「按」與「讀」分工，只出現在重點結論和應用卡裡，這兩處不能拿來當證據；而且報告自己也說保留按鍵是已經定型的做法。",
+
+  "A workflow argument — grip, scene presets and the scan-to-edit software path — that no theme here holds. The one control fact (a large start key under the screen) comes with no stated selection rule.":
+    "這是一個工作流程的論點 —— 握把、場景預設，以及從掃描到編輯的軟體路徑 —— 現有的主題都容納不了。唯一一項控制件的事實（螢幕下方的大型啟動鍵）也沒有交代為什麼這樣選。",
   "An existing switch, grip or dedicated key field carries the full interface, replacing menu depth.":
     "原本就有的撥桿、握把，或一整區專用按鍵，扛下了整個介面，取代層層選單。",
   "Give a Zebra handheld's major mode changes a dedicated physical switch position, and ring its carry handle or grip with the controls a worker reaches for first — so lifting the device out of a holster is already most of the setup, without a menu to navigate.":
@@ -1328,8 +1363,8 @@ window.I18N_ZH = {
   "Ray-Ban's audio and capture-enabled glasses, Meta's VR headset, Ring's camera family, XREAL's spatial displays and AURA eyewear, and Sony's wireless mic kit all treat sensing state, fit and point-of-use confirmation as explicit design problems — and increasingly treat the cable to an off-body compute pack as product architecture rather than a compromise. W46 adds two fixed-position cases: Samsung spreads one sensing platform across thirty frames that show the hardware instead of hiding it, and Arlo's doorbell makes the wired-or-battery decision the thing that determines what can be recorded at all.":
     "Ray-Ban 的音訊與拍攝眼鏡、Meta 的 VR 頭戴裝置、Ring 的相機家族、XREAL 的空間顯示器和 AURA 眼鏡，還有 Sony 的無線麥克風組，都把感測狀態、配戴貼合、使用當下的確認當成正式的設計題目在處理。而且愈來愈多產品把連到體外運算盒的那條線當成產品架構的一部分，不再當成妥協。W46 補進兩個「裝上去就不動」的案例：Samsung 把同一套感測平台鋪到三十款鏡框上，而且是把硬體露出來、不是藏起來；Arlo 的門鈴則讓「接線還是用電池」這個決定，直接決定它到底錄得到什麼。",
 
-  "Ray-Ban Meta and Ring pair a physical capture cue with swappable fit parts, Samsung puts an outward capture LED on a frame whose thick temple admits what it contains, XREAL and Sony show that fit calibration matters as much as the sensor, and AURA publishes the tether as a replaceable USB-C part rather than a captive assembly. Arlo adds the installation-time version of the same honesty: the power path, not the model name, decides whether pre-event footage exists. For Zebra: a bystander-legible capture cue, fit measured at hour eight rather than at fitting, the most-flexed cable kept as a stock line, and capability differences stated at the first setup screen.":
-    "Ray-Ban Meta 和 Ring 把實體的拍攝提示和可更換的貼合零件綁在一起；Samsung 在鏡框外側放一顆拍攝指示燈，而那支加厚的鏡腳本來就不打算假裝自己是普通眼鏡；XREAL 和 Sony 證明貼合校正和感測器一樣重要；AURA 則把那條線列成可更換的 USB-C 標準件，不是焊死的一截。Arlo 把同一種誠實推到安裝那一刻：決定有沒有「事件前」畫面的是電源方式，不是型號。對 Zebra 來說：拍攝提示要連旁邊的人都讀得懂，貼合要量第八小時而不是試戴當下，彎折最兇的那條線要有常備料號，能力差異要在設定的第一個畫面就說清楚。",
+  "Ray-Ban Meta and Ring pair a physical capture cue with swappable fit parts, Samsung puts an outward capture LED on a frame whose thick temple admits what it contains, XREAL and Sony show that fit calibration matters as much as the sensor, and AURA publishes the tether as a replaceable USB-C part rather than a captive assembly, while PICO's separate compute unit makes cable routing and a clear mode indicator essential. Arlo adds the installation-time version of the same honesty: the power path, not the model name, decides whether pre-event footage exists. For Zebra: a bystander-legible capture cue, fit measured at hour eight rather than at fitting, the most-flexed cable kept as a stock line, and capability differences stated at the first setup screen.":
+    "Ray-Ban Meta 和 Ring 把實體的拍攝提示和可更換的貼合零件綁在一起；Samsung 在鏡框外側放一顆拍攝指示燈，而那支加厚的鏡腳本來就不打算假裝自己是普通眼鏡；XREAL 和 Sony 證明貼合校正和感測器一樣重要；AURA 則把那條線列成可更換的 USB-C 標準件，不是焊死的一截；而 PICO 把運算放在獨立的單元裡，連帶讓線怎麼走、現在是哪種模式，都得講清楚。Arlo 把同一種誠實推到安裝那一刻：決定有沒有「事件前」畫面的是電源方式，不是型號。對 Zebra 來說：拍攝提示要連旁邊的人都讀得懂，貼合要量第八小時而不是試戴當下，彎折最兇的那條線要有常備料號，能力差異要在設定的第一個畫面就說清楚。",
 
   "ANYmal's credentialed door access, Sharpa's haptic manipulation hardware, Skydio's docked F10 drone, DJI's Matrice 5T and Signode's five-class AMR portfolio all push autonomy past capability — into identity, readiness, shared-space signalling and whether what the machine brought back can be acted on by someone else. W46 moves the same question onto the machine's own body: Ring's Rover turns a screen outward at the room it is patrolling, its Drone's dock covers the camera, and Apptronik's Apollo 2 gives task progress and battery state a fixed home on the chest.":
     "ANYmal 帶憑證的門禁、Sharpa 的觸覺操作硬體、Skydio 有停靠座的 F10、DJI 的 Matrice 5T，還有 Signode 五種車型的 AMR 產品線，都把自主性推過了「能不能做到」這一關，進到身分、就緒狀態、共用空間裡的示意，以及機器帶回來的東西下一個人能不能真的拿來用。W46 把同一個問題挪到機器自己的身體上：Ring 的 Rover 把螢幕朝外，對著它正在巡的那個空間；它的 Drone 停進座裡時相機被蓋住；Apptronik 的 Apollo 2 則把任務進度和電量固定放在胸口。",
@@ -1337,8 +1372,8 @@ window.I18N_ZH = {
   "Permission, readiness and visibility are designed as deliberately as motion":
     "權限、就緒狀態和可見度，現在和運動本身一樣是刻意設計出來的",
 
-  "ANYmal joins the building's existing identity system instead of carrying its own, Skydio makes the dock establish readiness before a mission starts, DJI is judged on whether the next person can act on what it brought back, and Apollo 2 puts task and charge state on the chest where a passing worker reads it rather than in a fleet console. For Zebra: a request-grant-deny path that reuses site access control, a cradle that establishes shift-readiness rather than displaying it, a capture a worker can hand on without the scene being rebuilt, and one fixed place on every machine where its current job reads at standing distance.":
-    "ANYmal 是加入建築物原本的身分系統，而不是自己另外帶一套；Skydio 讓停靠座在任務開始前就把「就緒」這件事建立起來；DJI 被檢驗的是下一個人能不能拿它帶回來的東西直接行動；Apollo 2 則把任務和電量放在胸口，讓路過的作業人員自己讀，而不是去開後台。對 Zebra 來說：請求、核可、拒絕這條路應該沿用現場既有的門禁系統；充電座應該負責「建立」交班就緒，而不只是顯示；一次拍攝要能交給下一個人，而不必重建現場；還有，每一台機器上都該有同一個固定位置，站著就能讀出它現在在做什麼。",
+  "ANYmal joins the building's existing identity system instead of carrying its own, Skydio makes the dock establish readiness before a mission starts, DJI is judged on whether the next person can act on what it brought back, Apollo 2 puts task and charge state on the chest where a passing worker reads it rather than in a fleet console, and NOETIX's Boomy groups a red emergency stop with its I/O ports and quick-swap battery on the rear. For Zebra: a request-grant-deny path that reuses site access control, a cradle that establishes shift-readiness rather than displaying it, a capture a worker can hand on without the scene being rebuilt, and one fixed place on every machine where its current job reads at standing distance.":
+    "ANYmal 是加入建築物原本的身分系統，而不是自己另外帶一套；Skydio 讓停靠座在任務開始前就把「就緒」這件事建立起來；DJI 被檢驗的是下一個人能不能拿它帶回來的東西直接行動；Apollo 2 則把任務和電量放在胸口，讓路過的作業人員自己讀，而不是去開後台；NOETIX 的 Boomy 則把紅色急停、I/O 接口和快換電池集中在背面。對 Zebra 來說：請求、核可、拒絕這條路應該沿用現場既有的門禁系統；充電座應該負責「建立」交班就緒，而不只是顯示；一次拍攝要能交給下一個人，而不必重建現場；還有，每一台機器上都該有同一個固定位置，站著就能讀出它現在在做什麼。",
 
   "Logitech's Rally Bar 2 and Rally System 2 Pro turn room hardware into serviceable, managed modules with status visible before anyone walks in; Apple's HomeView extends shared-screen logic into the home; Sigma's fp2 and Teenage Engineering's EP-35 show a physical switch or handle can replace menu depth as the primary interface; and Sony's ELF-MN1 and Fujifilm's instax mini Evo 2 add two newer moves — delivering depth to one viewer with no worn optics at all, by steering light to each eye and tracking the observer, and placing a deliberate preview between capture and an irreversible print. W46 adds the installed case: SwitchBot's curtain motor publishes 20 mm wall and 40 mm dual-track clearances as pass-or-fail figures and lets its battery module come off while the motor stays on the rail.":
     "Logitech 的 Rally Bar 2 和 Rally System 2 Pro 把空間硬體變成可維修、受管理的模組，人還沒走進去就看得到狀態。Apple 的 HomeView 把共用螢幕的邏輯延伸到家裡。Sigma 的 fp2 和 Teenage Engineering 的 EP-35 則證明一顆實體撥桿或一支提把就能取代層層選單，當成主要介面。Sony 的 ELF-MN1 和 Fujifilm 的 instax mini Evo 2 又帶來兩個新做法：不戴任何光學裝置，靠分別把光導到兩眼、再追著觀看者走，就給單一觀看者立體感；以及在拍和印之間刻意插進一道預覽。W46 補上「裝上去之後」的案例：SwitchBot 的窗簾馬達把 20 mm 的牆面間隙和 40 mm 的雙軌間距寫成可以當場判定過不過的數字，而且電池模組拆得下來，馬達還留在軌道上。",
@@ -1346,8 +1381,8 @@ window.I18N_ZH = {
   "Consumer electronics treat one physical element as the whole interface":
     "消費性電子把單一個實體元件當成整個介面",
 
-  "Sigma's STILL/CINE switch and Teenage Engineering's handle replace menu depth, Logitech makes room status readable before anyone walks in, Apple adapts a shared screen to who is approaching, and Fujifilm puts a preview before film is spent. SwitchBot adds the other half of that honesty — it says in millimetres where it will not fit, and keeps the part needing regular attention reachable without undoing the install. For Zebra: one dedicated switch instead of a menu, an availability signal readable from outside the room, a review step in front of anything a worker cannot undo, and a published mounting envelope a site can fail before it buys.":
-    "Sigma 的 STILL/CINE 撥桿和 Teenage Engineering 的提把取代了層層選單；Logitech 讓空間狀態在人走進去之前就讀得到；Apple 讓共用螢幕隨著靠近的人改變；Fujifilm 在底片被用掉之前先放一道預覽。SwitchBot 補上這種誠實的另一半 —— 它用公釐講清楚自己哪裡裝不下，也讓需要定期照顧的那個零件不必拆掉安裝就拿得到。對 Zebra 來說：用一顆專屬撥桿取代一層選單；讓可用狀態從房間外就讀得到；在任何無法復原的動作前面放一道確認；還有，把安裝尺寸公開成一組數字，讓場域在買之前就能自己判定不合格。",
+  "Sigma's STILL/CINE switch and Teenage Engineering's handle replace menu depth, Logitech makes room status readable before anyone walks in, Apple adapts a shared screen to who is approaching, Fujifilm puts a preview before film is spent and gives its X-T6 a second function as its own physical ring rather than another button, and Nikon's Z70 puts frequent settings on a rotary selector and shows recording state on a front tally. SwitchBot adds the other half of that honesty — it says in millimetres where it will not fit, and keeps the part needing regular attention reachable without undoing the install. For Zebra: one dedicated switch instead of a menu, an availability signal readable from outside the room, a review step in front of anything a worker cannot undo, and a published mounting envelope a site can fail before it buys.":
+    "Sigma 的 STILL/CINE 撥桿和 Teenage Engineering 的提把取代了層層選單；Logitech 讓空間狀態在人走進去之前就讀得到；Apple 讓共用螢幕隨著靠近的人改變；Fujifilm 在底片被用掉之前先放一道預覽，X-T6 則讓第二項功能有自己的實體轉環，而不是再多一顆按鍵；Nikon 的 Z70 把常用設定放在旋轉選擇器上，錄影狀態則顯示在機身前方的指示燈。SwitchBot 補上這種誠實的另一半 —— 它用公釐講清楚自己哪裡裝不下，也讓需要定期照顧的那個零件不必拆掉安裝就拿得到。對 Zebra 來說：用一顆專屬撥桿取代一層選單；讓可用狀態從房間外就讀得到；在任何無法復原的動作前面放一道確認；還有，把安裝尺寸公開成一組數字，讓場域在買之前就能自己判定不合格。",
 
   "What touches the body and what carries the load are separate parts":
     "碰到身體的那個零件，和承重的那個零件，是分開的兩件事",
@@ -1604,8 +1639,8 @@ window.I18N_ZH = {
   "Logitech splits the load-bearing structure from the soft contact band so each can be tuned alone, Amazfit makes power recovery continuous and readable in direct sun, and Aina narrows a finger-worn interface to one action at a time with the confirmation kept explicit. For Zebra: does one part currently do both jobs, do state cues survive the lighting workers actually stand in, and does every gesture path keep a gloved hardware fallback?":
     "Logitech 把承重的結構和柔軟的接觸帶分開，讓兩邊可以各自調整；Amazfit 讓補電變成持續發生的事，而且在大太陽底下也讀得到；Aina 把戴在手指上的介面收窄到一次一個動作，確認這一步維持明確。對 Zebra 來說要問三件事：現在是不是同一個零件在扛這兩個工作？狀態提示在作業人員真正站著的那種光線下還讀得到嗎？每一條手勢路徑，是不是都還留著戴手套也能用的硬體備援？",
 
-  "Galaxy Tab, Kindle and OPPO treat attachment and control placement as decisions the maker owns, Turtle Beach lets the outline declare which input mode is live, and motorola designs finish, camera architecture and grip as one system so the surface says where the hand belongs. For Zebra: glove-test the control layout, design in-hand and docked as separate targets, and check a refined finish still tells a gloved hand where to hold.":
-    "Galaxy Tab、Kindle 和 OPPO 把「配件怎麼接、控制件放哪裡」當成原廠自己該負責的決定；Turtle Beach 讓外形輪廓直接說出目前是哪一種輸入模式；motorola 則把表面處理、相機架構和握持當成同一套系統設計，讓表面自己說出手該放哪裡。對 Zebra 來說：控制件配置要戴著手套實測，手持和放在座上要當成兩個分開的設計目標，並且確認講究的表面處理，對戴著手套的手仍然指得出該握哪裡。",
+  "Galaxy Tab, Kindle and OPPO treat attachment and control placement as decisions the maker owns, Turtle Beach lets the outline declare which input mode is live, motorola designs finish, camera architecture and grip as one system so the surface says where the hand belongs, and Huawei's Mate X8 treats the folded and open states as two primary working surfaces, with a camera grip as an optional accessory. For Zebra: glove-test the control layout, design in-hand and docked as separate targets, and check a refined finish still tells a gloved hand where to hold.":
+    "Galaxy Tab、Kindle 和 OPPO 把「配件怎麼接、控制件放哪裡」當成原廠自己該負責的決定；Turtle Beach 讓外形輪廓直接說出目前是哪一種輸入模式；motorola 則把表面處理、相機架構和握持當成同一套系統設計，讓表面自己說出手該放哪裡；Huawei 的 Mate X8 則把闔起和展開都當成主要的工作表面，相機握把只是選配配件。對 Zebra 來說：控制件配置要戴著手套實測，手持和放在座上要當成兩個分開的設計目標，並且確認講究的表面處理，對戴著手套的手仍然指得出該握哪裡。",
 
   "adidas reserves the binding geometry, so the one surface that must mate with another product is off-limits to styling, puts adjustment where a hand reaches it on a slope, and treats grip, impact and attachment as separately engineered zones. For Zebra: which mount geometry is currently negotiable in a styling review and should not be, and is adjustment reachable in the posture the work is actually done in?":
     "adidas 把固定器的幾何保留下來，所以那個唯一必須和另一個產品咬合的表面，造型部門動不了；調整點放在人在坡上真的伸得到手的位置；抓握、衝擊和接附則當成三個各自工程化的區域。對 Zebra 來說：目前有哪一組安裝幾何，在造型評審裡是可以被討價還價的 —— 而它其實不該是？還有，調整點在工作真正發生的那個姿勢下，搆得到嗎？",
