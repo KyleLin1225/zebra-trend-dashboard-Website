@@ -2,8 +2,8 @@
 
 A static site. No build step, no dependencies, no package manager. Open `index.html` and it runs.
 
-Covers **2026-09-21 – 2026-11-23** (W39–W47), 63 reports across 9 weekly releases,
-6 single reports and 2 launch events. Figures read off the running site on 2026-11-26,
+Covers **2026-09-21 – 2026-12-06** (W39–W49), 74 reports across 11 weekly releases,
+6 single reports and 2 launch events. Figures read off the running site on 2026-12-08,
 not carried forward — an earlier version of this paragraph still said W39–W45 and
 54 reports a week after W46 shipped.
 

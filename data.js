@@ -3,7 +3,7 @@
 // Folder convention: weeks/<W##>/... for weekly-bundled reports, singles/... for standalone reports.
 // report.file is ROOT-RELATIVE (resolved against the site root, used by report-viewer.html as an iframe src).
 
-const PERIOD_LABEL = "2026-09-21 – 2026-11-23"; // 2026-11-26: 11-15 (W46) -> 11-22 (W47 week end) -> 11-23 (KEYENCE BT-A800 single report, dated 23 Nov)
+const PERIOD_LABEL = "2026-09-21 – 2026-12-06"; // 2026-12-08: 11-15 (W46) -> 11-22 (W47) -> 11-23 (KEYENCE single) -> 12-06 (W49 week end)
 
 // V4 TEST — homepage synthesis narrative tying the current Top Signals together into one
 // throughline, instead of leaving three independent cards for the reader to connect themselves.
@@ -477,6 +477,95 @@ const DOMAINS = [
 ];
 
 const WEEKS = [
+  // ===== W49 + W48 ADDED 2026-12-08 from 01_Weekly Report\W49 and \W48 (both dropped in at 16:21 on
+  // 8 Dec; byte-identical to the 04_GPT_Weekly Report copies). A separate two-production situation
+  // exists again for W49: a six-topic GPT edition (this one, which the site reads) and a Claude
+  // scheduled production in 03_Claude_Weekly Report\...\Weekly_W49_Production with different topics.
+  // Dates are each product's own announcement date, looked up 2026-12-08 — the reports print none:
+  //   W48: Bambu S1 26 Nov (formal launch; teased 12 Oct) · Bambu P3C 24 Nov · ZSA Wireless Voyager 24 Nov
+  //        · HUAWEI Mate X8 24 Nov (CHINA launch; no global date announced) · NOETIX Boomy 24 Nov
+  //        (Kickstarter launch, ships Jan 2027 and crowdfunding fulfilment is not guaranteed)
+  //   W49: PICO Space Pro 2 Dec (CHINA launch; overseas 2027) · Insta360 Ace Pro 3 1 Dec (China and
+  //        Taiwan only so far) · Fujifilm X-T6 2 Dec · Shark Jet 1 Dec · Honda Alpha 2 Dec (INDIA
+  //        unveil; deliveries Jan 2027) · Nikon Z70 3 Dec
+  // So five of the eleven are regional first launches. They are in on the strength of the reports'
+  // own evidence, but "new" for them means new to this corpus, not available to a Zebra customer.
+  // Domains follow the report's SUBJECT (§8): handheld 3D scanner → ai (beside Creality Raptor);
+  // desktop tool-changer printer, split keyboard and the three photography cameras and the dryer →
+  // consumer (cameras already live there: Sigma fp2, instax); foldable → mobile; humanoid → robotics;
+  // head-worn compute → ai (XREAL AURA and Meta VR Glasses are filed there); EV → automotive.
+  // W49 is camera-heavy — three of six are cameras (Insta360, Fujifilm, Nikon), four of six land in
+  // `consumer`. That is the slate diversity gate (feedback_slate_diversity_gate) failing softly; it is
+  // the user's chosen edition, so it is synced and the lopsidedness is recorded, not hidden.
+  {
+    id: "W49", year: 2026, label: "W49", dateRange: "30 Nov – 6 Dec 2026",
+    indexFile: "weeks/W49/index.html",
+    zipName: "Weekly_Design_Trend_Report_2026-W49_30_Nov-06_Dec_2026.zip",
+    reports: [
+      { title: "PICO Space Pro", date: "2026-12-02", domain: "ai",
+        blurb: "A 264 g visor tethered to a 390 g compute puck by a 4.2 mm optical fibre makes the cable, strap and carrier the designed parts of a head-worn computer.",
+        hero: "https://lf16-statics.picovr.com/obj/pico-fe-sg/official-website/static/image/card-street.6cb39074ff.webp",
+        file: "weeks/W49/01_PICO_Space_Pro.html",
+        tags: ["ai device","xr","head-worn","mixed reality","compute puck","tether","pico"] },
+      { title: "Insta360 Ace Pro 3", date: "2026-12-01", domain: "consumer",
+        blurb: "An action camera that changes role by changing hardware: a mechanical-aperture Leica lens, clip-on lens mods and a grip with dials, instead of menu modes.",
+        hero: "https://petapixel.com/assets/uploads/2026/12/insta360-ace-pro-3-black-white-outdoors.jpg",
+        file: "weeks/W49/02_Insta360_Ace_Pro_3.html",
+        tags: ["consumer electronics","camera","action camera","modular","lens mods","grip","insta360"] },
+      { title: "Fujifilm X-T6", date: "2026-12-02", domain: "consumer",
+        blurb: "The SLR silhouette stays and everything the thumb touches is rebuilt: recessed sub-dials, a locking drive dial and a machined-aluminium shutter button.",
+        hero: "https://petapixel.com/assets/uploads/2026/12/Fujifilm-X-T6-Review-Autofocus-Fujifilms-Final-Hurdle-Has-Been-Cleared.jpg",
+        file: "weeks/W49/03_Fujifilm_X-T6.html",
+        tags: ["consumer electronics","camera","mirrorless","dials","physical controls","thumb reach","fujifilm"] },
+      { title: "Shark Jet", date: "2026-12-01", domain: "consumer",
+        blurb: "A compact dryer closes its handle into a D: a rear grip to dry, a front grip under the nozzle to aim, which turns holding into part of steering.",
+        hero: "https://images.fastcompany.com/image/upload/f_jpg,q_auto,c_fit,w_1024/wp-cms-2/2026/11/p-1-91649813-sharkninja-hair-dryer.jpg",
+        file: "weeks/W49/04_Shark_Jet.html",
+        tags: ["consumer electronics","hair dryer","handheld","grip","ergonomics","shark"] },
+      { title: "Honda Alpha", date: "2026-12-02", domain: "automotive",
+        blurb: "Honda keeps climate and seat-vent buttons under the vents, moves the selector to a column stalk and gives the screen tiles, so pressing and reading are separate.",
+        hero: "https://cdn.cartoq.com/photos/alpha_tvc_featured_50d31501b1.webp",
+        file: "weeks/W49/05_Honda_Alpha.html",
+        tags: ["automotive","car","ev","electric vehicle","cabin","physical controls","column stalk","honda"] },
+      { title: "Nikon Z70", date: "2026-12-03", domain: "consumer",
+        blurb: "A new rotary selector, visible recording signals and configurable controls combine fast capture with a clearer physical path through still and video work.",
+        hero: "https://images.contentstack.io/v3/assets/blt0e5ec1de4817c440/blt4c3ec4671fbc9a28/6afc78e9657dd0aeabea79ed/hero_dekstop.jpg",
+        file: "weeks/W49/06_Nikon_Z70.html",
+        tags: ["consumer electronics","camera","mirrorless","rotary selector","recording signal","configurable controls","nikon"] }
+    ]
+  },
+  {
+    id: "W48", year: 2026, label: "W48", dateRange: "23 – 29 Nov 2026",
+    indexFile: "weeks/W48/index.html",
+    zipName: "Weekly_Design_Trend_Report_2026-W48_23-29_Nov_2026.zip",
+    reports: [
+      { title: "Bambu Lab S1", date: "2026-11-26", domain: "ai",
+        blurb: "A 710 g wireless scanner puts grip, controls and live feedback in one body, while scene presets and edit tools turn capture into a guided end-to-end workflow.",
+        hero: "https://storage.ghost.io/c/8d/d9/8dd9f85b-21c3-4782-bba8-8778cd8f2f93/content/images/size/w1200/2026/11/S1-000.jpg",
+        file: "weeks/W48/bambu-lab-s1.html",
+        tags: ["ai device","3d scanner","handheld scanner","wireless","scene presets","grip","bambu lab"] },
+      { title: "Bambu Lab P3C", date: "2026-11-24", domain: "consumer",
+        blurb: "A seven-position tool rack, enclosed material handling and a touchscreen workflow in a smaller desktop machine, exposing service and loading tradeoffs behind rapid material changes.",
+        hero: "https://storage.ghost.io/c/8d/d9/8dd9f85b-21c3-4782-bba8-8778cd8f2f93/content/images/size/w1200/2026/11/P3C-001.jpg",
+        file: "weeks/W48/bambu-lab-p3c.html",
+        tags: ["consumer electronics","3d printer","tool changer","modular","material loading","service access","bambu lab"] },
+      { title: "ZSA Wireless Voyager", date: "2026-11-24", domain: "consumer",
+        blurb: "A split wireless keyboard combines adjustable posture, replaceable cells, attachable trackball and trackpad, and software-disclosed key states for a serviceable workstation ecosystem.",
+        hero: "https://www.yankodesign.com/images/design_news/2026/11/zsas-wireless-voyager-split-keyboard-makes-room-for-replaceable-batteries/zsa-wireless-voyager-split-ergo-keyboard-08.jpg",
+        file: "weeks/W48/zsa-wireless-voyager.html",
+        tags: ["consumer electronics","keyboard","split keyboard","modular","replaceable battery","trackball","zsa"] },
+      { title: "HUAWEI Mate X8", date: "2026-11-24", domain: "mobile",
+        blurb: "The foldable shifts from pocket phone to wide workspace, using hinge structure, app continuity and optional camera and pen accessories to extend a single mobile device across tasks.",
+        hero: "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/phones/mate-x8/img/design/design-color-1-2x.webp",
+        file: "weeks/W48/huawei-mate-x8.html",
+        tags: ["mobile","phone","foldable","hinge","workspace","camera module","huawei"] },
+      { title: "NOETIX Boomy", date: "2026-11-24", domain: "robotics",
+        blurb: "Boomy packages movement, vision, voice and an open programming path in a compact robot, with visible safety, battery and I/O details that make the hardware ecosystem part of the experience.",
+        hero: "https://b.kickoffpages.com/assets/114484/45f6fa3d-0364-42ad-89c2-02d24f3b0c45/2b910964-f686-4199-96f1-5e65661c32a4/noetix-fb-banner-1640-856px-1.jpg",
+        file: "weeks/W48/noetix-boomy.html",
+        tags: ["robotics","humanoid","programmable","emergency stop","quick-swap battery","education","noetix"] }
+    ]
+  },
   // ===== W47 ADDED 2026-11-26 from 01_Weekly Report\W47 (ZIP "Physical Controls"). Five standalone
   // topics, no launch event. NOTE there are two W47 productions: this five-topic one (the one the
   // user placed in 01_Weekly Report, which is what the site reads) and a two-topic scheduled Claude
@@ -1144,8 +1233,13 @@ const TOP_SIGNALS = [
     keyword: "The Chassis Is a Mounting Platform",
     domain: "consumer",
     statement: "The body is being published as an attachment interface — threads, rails, pogo pins, clips — so accessories become product architecture.",
-    detail: "Sigma covers the fp2 chassis in 1/4-20 threads, OPPO ships a factory Tilta rig where one mount accepts lens, light and fan, and Teenage Engineering's clips turn the case into a rack. Toyota scales the same idea to a vehicle: five Snowhunter concepts share one cargo, protection and access interface across different body sizes. The interface is documented, not left to third parties.",
-    evidence: ["Sigma fp2", "OPPO Find X10 Series", "Teenage Engineering EP-35", "Antigravity A1 Follow Me Bundle", "Amazon Alexa Tablets", "Panasonic TOUGHBOOK 34", "Toyota Snowhunter Concept Family"],
+    detail: "Sigma covers the fp2 chassis in 1/4-20 threads, OPPO ships a factory Tilta rig where one mount accepts lens, light and fan, and Teenage Engineering's clips turn the case into a rack. Toyota scales the same idea to a vehicle: five Snowhunter concepts share one cargo, protection and access interface across different body sizes. The interface is documented, not left to third parties. Insta360's Ace Pro 3 (front lens mods) and ZSA's Wireless Voyager (clip-on pointing modules) apply the same idea at smaller scale.",
+    // MERGED 2026-12-08 (W48/W49): Insta360 Ace Pro 3 and ZSA Wireless Voyager added to the evidence of this
+    // existing signal rather than given their own entry. Both cite analytical-section headings ("Optics that
+    // attach in front of the lens"; "Bring pointer travel under the hand"). Evidence 7 -> 9. Bambu Lab P3C and
+    // HUAWEI Mate X8 were NOT added: a tool rack and an optional camera module are theme cases, not a chassis
+    // published as an interface.
+    evidence: ["Sigma fp2", "OPPO Find X10 Series", "Teenage Engineering EP-35", "Antigravity A1 Follow Me Bundle", "Amazon Alexa Tablets", "Panasonic TOUGHBOOK 34", "Toyota Snowhunter Concept Family", "Insta360 Ace Pro 3", "ZSA Wireless Voyager"],
     heroOverride: "https://www.oppo.com/content/dam/oppo_com/oppo/product-asset-library/find-x/find-x10-series-en/find-x10-pro-max/en/white-gray/v1/assets/video-professionism-en-4.jpg.avif"
   }
 ];
@@ -1256,14 +1350,20 @@ const THEMES = [
       { report: "Creality Raptor Pro Max", at: "Controls at the grip", layer: "product-fact",
         note: "Four peripheral keys around a central action sit on the grip so frequent capture actions do not need a trip back to the computer screen. The stated reason is frequency, not a working constraint; the report does not say why the keys had to be on the grip." },
       { report: "Amflow UE Carbon Pro", at: "Direct thumb action", layer: "product-fact",
-        note: "A small 1.4-inch touchscreen is paired with physical buttons for frequent ride actions, operated without releasing the handlebar. The report states the physical buttons are for the frequent ride actions; it does not say which actions those are." }
+        note: "A small 1.4-inch touchscreen is paired with physical buttons for frequent ride actions, operated without releasing the handlebar. The report states the physical buttons are for the frequent ride actions; it does not say which actions those are." },
+      // ===== W48/W49 ADDED 2026-12-08 — two camera cases. Both are from a category where dials were never replaced by glass,
+      // so they SUPPORT the rule but cannot show a screen-first brand keeping a control; read them as weaker than Ferrari or Tesla.
+      { report: "Fujifilm X-T6", at: "Top-plate map", layer: "product-fact",
+        note: "Exposure choices are laid out left to right as a physical map on the top plate, with a locking drive dial and a second ring stacked under the main dial. The report reads this as a control hierarchy; why these controls and not others is our inference, not a statement the report makes." },
+      { report: "Nikon Z70", at: "Recording control", layer: "product-fact",
+        note: "A dedicated red-marked recording button sits apart from the other top controls, while a rear rotary selector handles the next setting under the thumb. One key for the action that changes what the camera is doing." }
     ],
     // `inferenceShort` and `limitShort` are the one-line versions shown on the dashboard; the full
     // `inference` and `limits` below are for V5_CHANGES.md and for anyone auditing the theme.
     // Added 2026-11-05 after the first build put every field on the page at once and made the
     // domain pages unreadable. Keep these to roughly 25 words — they sit in a single line slot.
     inferenceShort: "The rule is not “keep the important controls” — it is keep the one that is frequent, sets a mode, or survives committed hands.",
-    limitShort: "Thirteen of nineteen are consumer or automotive, where a physical control is also a premium cue — some of this may be priced rather than reasoned.",
+    limitShort: "Fifteen of twenty-one are consumer or automotive, where a physical control is also a premium cue — some of this may be priced rather than reasoned.",
     inference: "Across these cases the selection rule is observable and consistent, and it is not 'keep the important controls'. It is: keep the control whose action is frequent, sets a mode, or has to survive committed hands. Three brands state the rule in their own words rather than leaving it to be inferred.",
     notSupporting: [
       { case: "Jetta M6",           why: "Cited in V3/V4 as 'the single remaining dial that declares mode'. The report's only dial is in an apply card, and it is for the most-used function. Removed from the site in V5." },
@@ -1271,9 +1371,9 @@ const THEMES = [
       { case: "Turtle Beach Stealth Flip Wireless Controller", why: "Controls are relocated and duplicated, not selected — the report is about reconfiguration, not about what earns a control." },
       { case: "Volkswagen ID. Polo GTI Clubsport Concept", why: "Added 2026-11-26 and deliberately NOT counted. It looks like the obvious W47 case — a track cockpit built around the wheel — but the report says the show car has no working infotainment system and that its cockpit 'documents control placement rather than software menu behavior'. A styled mock-up with nothing behind the screen cannot show which actions were kept physical and which were moved to glass, so it is not a selection decision." }
     ],
-    counts: { reports: 19, brands: 15, families: 19, events: 17,
-      note: "Alfa Romeo, Peugeot and Citroën are three Stellantis marques from one Mondial press day; Kindle is Amazon. W45 adds Yamaha and Aina, W46 adds Polestar, and W47 adds Creality and Amflow as new brands plus a second Teenage Engineering report (EP/BC–1 after EP-35, a month apart, a different product line). Fifteen independent brands across seventeen independent occasions is the honest figure." },
-    limits: "Thirteen of the nineteen are consumer or automotive products, where a physical control is also a premium cue — so some of this may be priced rather than reasoned. TOUGHBOOK and the A1 are the only cases where the stated driver is a working constraint (gloves) rather than feel; the three W47 cases all state frequency instead. The corpus still contains no case of a brand REMOVING a control, so the rule is derived only from survivors; that is a survivorship bias we cannot correct from these reports. A deletion case was briefly recorded here from an earlier W45 edition and was withdrawn on 2026-11-10 when that edition was replaced — the replacement Yamaha report does not describe a clutch lever or gear pedal being removed.",
+    counts: { reports: 21, brands: 17, families: 21, events: 19,
+      note: "Alfa Romeo, Peugeot and Citroën are three Stellantis marques from one Mondial press day; Kindle is Amazon. W45 adds Yamaha and Aina, W46 adds Polestar, and W47 adds Creality and Amflow as new brands plus a second Teenage Engineering report (EP/BC–1 after EP-35, a month apart, a different product line). W49 adds Fujifilm and Nikon on their own occasions (2 and 3 Dec), both new brands here. Seventeen independent brands across nineteen independent occasions is the honest figure." },
+    limits: "Fifteen of the twenty-one are consumer or automotive products, where a physical control is also a premium cue — so some of this may be priced rather than reasoned. TOUGHBOOK and the A1 are the only cases where the stated driver is a working constraint (gloves) rather than feel; the three W47 cases all state frequency instead, and the two W49 cameras (Fujifilm, Nikon) state exposure state and a dedicated record key. Cameras kept their dials through the touchscreen era, so those two cannot show a screen-first brand deciding to keep one. The corpus still contains no case of a brand REMOVING a control, so the rule is derived only from survivors; that is a survivorship bias we cannot correct from these reports. A deletion case was briefly recorded here from an earlier W45 edition and was withdrawn on 2026-11-10 when that edition was replaced — the replacement Yamaha report does not describe a clutch lever or gear pedal being removed.",
     zebraQuestions: [
       "Zebra handhelds already carry six or more remappable keys, so the question is not whether to have physical controls — it is whether the current assignment follows the rule these products follow. Which Zebra key is spent on a mode rather than a momentary action?",
       "The Kindle case is the one to test commercially: is a control worth keeping if it ships in an accessory rather than the base device? Zebra already sells Trigger Handles, so this is a question about what belongs in the box, not about feasibility.",
@@ -1308,18 +1408,27 @@ const THEMES = [
         note: "The player attaches to the K.O.–AMP 35, combining playback and amplification into one compact system. Same brand as the EP-35 already cited above, so it adds a report but not a new brand." },
       // ===== KEYENCE BT-A800 ADDED 2026-11-26 (single report, 23 Nov). A rugged handheld, so the first case from the category this theme is ultimately about.
       { report: "KEYENCE BT-A800", at: "Two receiving stations", layer: "product-fact",
-        note: "One handset outline is received by a forklift receiver (BT-FM8, with a separate OP-89110 mount arm) and by a four-bay charging cradle (BT-UC84), so vehicle parking and fleet return share an envelope. The report is explicit that identical locking features or electrical contacts are NOT established by the views. Every part is KEYENCE-supplied, so this is a proprietary system, not a published interface." }
+        note: "One handset outline is received by a forklift receiver (BT-FM8, with a separate OP-89110 mount arm) and by a four-bay charging cradle (BT-UC84), so vehicle parking and fleet return share an envelope. The report is explicit that identical locking features or electrical contacts are NOT established by the views. Every part is KEYENCE-supplied, so this is a proprietary system, not a published interface." },
+      // ===== W48/W49 ADDED 2026-12-08 — four cases, ALL maker-supplied. None meets the "published" bar, so the strong version stays at four.
+      { report: "Insta360 Ace Pro 3", at: "Optics that attach in front of the lens", layer: "product-fact",
+        note: "Four lens mods in different shapes attach in front of the camera lens, and a grip with dials changes how the body is held. The report frames this as a camera whose role changes by changing parts rather than menu modes. Everything is Insta360-supplied." },
+      { report: "ZSA Wireless Voyager", at: "Bring pointer travel under the hand", layer: "product-fact",
+        note: "A red trackball sits in a slim module that attaches against the inner edge of a keyboard half, and a trackpad module can sit beside the other. The pointing device is chosen per task and clipped on; ZSA sells the modules, so this is a proprietary interface." },
+      { report: "Bambu Lab P3C", at: "Tool identity by form", layer: "visible-structure",
+        note: "The P3C tool head is pictured beside another maker tool for scale, and seven tools park in a rack above the build space. Variation between materials is carried by swappable tools, not by separate machines. The report treats the tool rack as the product and flags loading and access as real costs." },
+      { report: "HUAWEI Mate X8", at: "A separate imaging device", layer: "product-fact",
+        note: "A standalone camera module is pictured away from the phone body, so imaging capability is carried by an optional accessory rather than built in — the same strategy as the OPPO cage. A Huawei-supplied accessory, so proprietary." }
     ],
     inferenceShort: "What separates this from an ordinary accessory range is that the interface is published — made standard or documented — rather than left to be reverse-engineered.",
-    limitShort: "Only four of the fourteen genuinely publish anything. The rest are proprietary mounts the maker alone supplies, which is an accessory business and decades old.",
+    limitShort: "Only four of the eighteen genuinely publish anything. The rest are proprietary mounts the maker alone supplies, which is an accessory business and decades old.",
     inference: "The difference from ordinary accessory ranges is that the interface is being published — made visible, standard, or documented — rather than left for third parties to reverse-engineer. Sigma using an existing hot shoe and adidas protecting binding geometry are the two cases where this is unambiguous.",
     notSupporting: [
       { case: "Kindle 2026 Family", why: "Buttons in a cover is a cost decision about one control, not a published attachment interface. It belongs to the physical-controls theme as its exception." },
       { case: "Galaxy Tab S12 Ultra", why: "'Pen input starts without an add-on' argues the opposite — capability moved INTO the device rather than out to an accessory." }
     ],
-    counts: { reports: 14, brands: 12, families: 14, events: 13,
-      note: "Amazon appears once here. FIAT is Stellantis/Mondial. W47 adds Amflow and Creality as new brands and a second Teenage Engineering report (EP/BC–1, after EP-35), each on its own occasion; KEYENCE (23 Nov single report) is a further new brand. Twelve independent brands." },
-    limits: "'Published' is doing real work in this claim and only four cases genuinely meet it — Sigma's standard hot shoe, adidas's protected binding geometry, Toyota's shared range interface and, from W47, Amflow's use of the MIK HD rack standard. The rest show a proprietary mount that the maker alone supplies, which is an accessory business, not an open interface, and has been true for decades. Treat the strong version of this theme as resting on four cases, not fourteen. Amflow is also the first published-interface case from a bicycle, where borrowed mounting standards are long established — so it supports the pattern without being evidence that the pattern is new.",
+    counts: { reports: 18, brands: 16, families: 18, events: 17,
+      note: "Amazon appears once here. FIAT is Stellantis/Mondial. W47 adds Amflow and Creality as new brands and a second Teenage Engineering report (EP/BC–1, after EP-35), each on its own occasion; KEYENCE (23 Nov single report) is a further new brand. W48/W49 add Insta360, ZSA, Bambu Lab and Huawei, each a new brand on its own occasion. Sixteen independent brands." },
+    limits: "'Published' is doing real work in this claim and only four cases genuinely meet it — Sigma's standard hot shoe, adidas's protected binding geometry, Toyota's shared range interface and, from W47, Amflow's use of the MIK HD rack standard. The rest show a proprietary mount that the maker alone supplies, which is an accessory business, not an open interface, and has been true for decades. Treat the strong version of this theme as resting on four cases, not eighteen. The four cases added in W48/W49 are all maker-supplied, so the gap between the strong version and the whole set is now the widest it has been. Amflow is also the first published-interface case from a bicycle, where borrowed mounting standards are long established — so it supports the pattern without being evidence that the pattern is new.",
     zebraQuestions: [
       "Zebra already ships hand straps, Trigger Handles, Boots and Cradles against the same device. Which of those four interfaces could physically be shared, and which must stay separate because of load path or sealing? This is answerable with existing hardware and a fit study — no new product needed.",
       "Is Zebra's accessory interface documented to the level a customer could design against, or only to the level they can buy against? That distinction is what separates the three strong cases from the other seven.",
@@ -1335,6 +1444,13 @@ const THEMES = [
       // ===== W46 ADDED 2026-11-16 — two cases, and the first genuinely new ones since W44. Both
       // are access-PATH cases rather than styled-boundary cases, which shifts the balance the
       // `inference` below describes: that split is now four to two rather than three to two.
+      // ===== W48 ADDED 2026-12-08 — three cases. Two are access-PATH cases; the third (Bambu P3C) is cited because its own report records that the access path costs the user.
+      { report: "ZSA Wireless Voyager", at: "Make battery access unambiguous", layer: "product-fact",
+        note: "An underside photograph shows a screw marked for battery access beside a raised rear housing for a standard user-replaceable cell. The access point is labelled on the product itself. Outside the report, ZSA and the trade press describe the cell as a standard 18650, which would make it a stock part; the report itself does not say so." },
+      { report: "NOETIX Boomy", at: "Ports and stop together", layer: "visible-structure",
+        note: "The rear view groups a red physical emergency stop with the I/O ports and a quick-swap battery area. Battery access, connectors and the hard stop share one zone, which is a deliberate location rather than a styled boundary. Runtime is stated as up to three hours, so swapping is a routine act, not a rare one." },
+      { report: "Bambu Lab P3C", at: "Rack within reach", layer: "product-fact",
+        note: "With the front door open the seven parked tools sit directly above the build space. The report is explicit that independent hands-on coverage finds manual loading and access to the docked tools remain real operating costs — so this is an access path that exists and a cost that was measured by others, not a clean win." },
       // ===== W47 ADDED 2026-11-26 — one access-PATH case, and an honest caveat on its novelty.
       { report: "Amflow UE Carbon Pro", at: "Battery handoff", layer: "product-fact",
         note: "The 600 Wh pack is withdrawn from the frame with both hands and charged away from the bicycle, so the frequent service action — charging — is separated from the vehicle. The same decision as SwitchBot's, on a product that moves. The report's own wording about the release is a recommendation, not a finding, so no claim is made here about how the latch behaves." },
@@ -1359,8 +1475,8 @@ const THEMES = [
       { case: "OPPO Find X10 Series",   why: "A deliberate, prominent seam between two glass finishes with nothing serviceable behind it — the direct falsifier for equating a visible seam with repairability." },
       { case: "Galaxy Tab S12 Ultra",   why: "'Orderly accessory seams' are alignment aesthetics." }
     ],
-    counts: { reports: 9, brands: 8, families: 9, events: 8,
-      note: "Was the weakest theme in the set at six reports; W46 adds SwitchBot and Apptronik and W47 adds Amflow, each a new brand on its own occasion. Two of the nine are still the same Logitech Rally family from one launch, so this is eight independent brands across eight occasions." },
+    counts: { reports: 12, brands: 11, families: 12, events: 11,
+      note: "Was the weakest theme in the set at six reports; W46 adds SwitchBot and Apptronik and W47 adds Amflow, each a new brand on its own occasion. Two of the nine are still the same Logitech Rally family from one launch, so this is eight independent brands across eight occasions. W48 adds ZSA, NOETIX and Bambu Lab, each new on its own occasion: eleven brands across eleven occasions." },
     limits: "A removable battery is old practice on e-bikes, so Amflow adds a brand to this theme without adding evidence that the direction is new — it is the weakest of the access-path cases on novelty. Rugged and conferencing hardware have had defined service bays for years — for TOUGHBOOK in particular this is category baseline, not a change, so it cannot evidence a new direction. EU regulation (ESPR 2024/1781, Right to Repair 2024/1799 applying 31 Jul 2026, Battery Regulation 2023/1542 Art.11 from Feb 2027) explains why parts must come apart but requires none of this to be VISIBLE — a hidden screw and a PDF is full compliance. The voluntary move past compliance is the only part that is news, and it rests on Citroën and adidas, who are the two weakest cases technically.",
     zebraQuestions: [
       "Panasonic's 'battery exchange is a workflow state' is directly testable against Zebra hot-swap: time a shift-change swap in the real posture — gloved, device on a strap, in a cold store — rather than at a desk. Does the current access path survive that?",
@@ -1389,6 +1505,15 @@ const THEMES = [
       { report: "Galaxy Tab S12 Ultra",   at: "Keyboard changes working posture",          layer: "product-fact",      note: "The accessory changes the posture, so posture becomes a configuration rather than a property." },
       { report: "adidas FREERIDER 2027",  at: "Design the contact patch intentionally",    layer: "product-fact",      note: "The only case in the corpus where the contact patch is also the performance surface." },
       { report: "Sigma fp2",              at: "A hinge changes the shooting silhouette",   layer: "product-fact",      note: "A screen hinge that changes which posture the camera supports — the lightest case here." },
+      // ===== W48/W49 ADDED 2026-12-08 — four cases. PICO is the strongest: the report states the REMOVE-mass-from-the-body strategy in its own words.
+      { report: "PICO Space Pro", at: "Headset in one hand", layer: "product-fact",
+        note: "PICO states the head-worn part weighs about 264 g because computing and battery move elsewhere, and the report draws the right conclusion: where pressure lands matters more than total kit weight. This is the tether strategy this theme names — and, like the others, nothing here is measured over a shift." },
+      { report: "ZSA Wireless Voyager", at: "Let the halves find the hands", layer: "product-fact",
+        note: "Each half sits directly under its hand instead of pulling both wrists toward a shared centreline, and the halves tilt on their inner edges and can go vertical. Posture is a configuration, as with Galaxy Tab S12 Ultra, but here the body is the typist." },
+      { report: "Shark Jet", at: "Four sides to hold, not one", layer: "product-fact",
+        note: "Seen side-on the dryer is a closed loop rather than a barrel with a stick: a rear run to carry and dry, a front run under the nozzle to aim. Holding becomes part of steering. Drying-time and wrist-strain statements are SharkNinja own and not tested here." },
+      { report: "HUAWEI Mate X8", at: "A wide screen in seated use", layer: "visible-structure",
+        note: "A seated user holds the unfolded device as a broad, near-square surface looking down, while the closed body keeps a familiar phone stance. Two postures from one device, the same claim iPhone Duo makes about its opened state." },
       // ===== W47 ADDED 2026-11-26 — a worn-open-ear case, and the first with hands-on fit evidence.
       { report: "Xiaomi Clip", at: "Fit in practice", layer: "product-fact",
         note: "A C-shaped bridge seats on the outer ear without sealing the canal, so the attachment itself is the visible architecture. Reviewers report it stable during runs and cycling but say fit varies with ear shape and activity — the retention question is answered per person, not once in the specification. Xiaomi's China debut was in May 2026; this is its global launch." },
@@ -1397,15 +1522,15 @@ const THEMES = [
         note: "The electronics sit where an ordinary glasses arm would be thin, and Samsung cites roughly 41 grams. The report refuses to go further than that — it says a photograph cannot establish balance or pressure, and that the real question is how the weight distributes behind the ear across a full shift. That is the same unanswered question this theme's limits already record." }
     ],
     inferenceShort: "Two strategies get confused: redistribute the mass on the body, or move it off the body onto a tether. The second trades comfort for cable management.",
-    limitShort: "Thirteen of fifteen are worn by choice for an hour or two. Nothing here is measured over a full shift, including the claim that geometry beats weight.",
+    limitShort: "Seventeen of nineteen are consumer products used by choice, not under instruction for a full shift. Nothing here is measured over eight hours, including the claim that geometry beats weight.",
     inference: "Two distinct strategies are visible and are often confused: REDISTRIBUTE the mass on the body (Meta's temples, Logitech's contact band, Turtle Beach's grip) or REMOVE it from the body entirely onto a tether (XREAL's puck, Meta's handheld compute). The second trades a comfort problem for a cable-management problem, and no report in this corpus evaluates that trade over a full shift.",
     notSupporting: [
       { case: "Sony ELF-MN1",  why: "A fixed desk display. 'Track the observer position' adapts the image to the viewer, which is not a load or posture decision about a worn product." },
       { case: "Amazfit T-Rex Dual Solar", why: "'Charge while worn' is a power-path decision; the report makes no load or fit argument." }
     ],
-    counts: { reports: 15, brands: 11, families: 14, events: 12,
-      note: "Meta supplies three of the fifteen, all from the same W39 cycle, and XREAL two. W46 adds Samsung and W47 adds Xiaomi, each a new brand on its own occasion. Eleven independent brands — and the wearables evidence is still more concentrated than the report count suggests." },
-    limits: "Thirteen of fifteen are consumer products worn by choice for an hour or two. Xiaomi's reviewers wore the Clip on runs and rides, which is longer than a fitting but still not a shift. Zebra's wearables are worn under instruction for eight to twelve hours, and no report here measures anything over a full shift — the Ray-Ban Gen 3 report says geometry beats weight but does not test it over time either, and Samsung's own W46 report names the full-shift question without answering it. The tether strategy in particular is unvalidated for a working environment: moving mass to a belt pack is only a win if the cable survives the shift.",
+    counts: { reports: 19, brands: 15, families: 18, events: 16,
+      note: "Meta supplies three of the fifteen, all from the same W39 cycle, and XREAL two. W46 adds Samsung and W47 adds Xiaomi, each a new brand on its own occasion. W48/W49 add PICO, ZSA, SharkNinja and Huawei, each on its own occasion. Fifteen independent brands — and the wearables evidence is still more concentrated than the report count suggests." },
+    limits: "Seventeen of nineteen are consumer products used by choice, mostly for an hour or two (the keyboard and the dryer are hand-held, not worn). Xiaomi's reviewers wore the Clip on runs and rides, which is longer than a fitting but still not a shift. Zebra's wearables are worn under instruction for eight to twelve hours, and no report here measures anything over a full shift — the Ray-Ban Gen 3 report says geometry beats weight but does not test it over time either, and Samsung's own W46 report names the full-shift question without answering it. The tether strategy in particular is unvalidated for a working environment: moving mass to a belt pack is only a win if the cable survives the shift.",
     zebraQuestions: [
       "The 'geometry beats weight' claim is the single most testable thing in this corpus and it contradicts how wearable comfort is usually specified. Run it: same mass, different load paths, measured at hour eight rather than at fitting.",
       "For the tether strategy, the open question is not comfort but failure — what does a belt-pack cable do across a full shift of reaching, twisting and docking? Compare against a self-contained unit on the same route.",
@@ -1418,6 +1543,13 @@ const THEMES = [
     problem: "Not whether a product shows its state, but who the cue is for: the operator, a bystander, or a remote supervisor.",
     productPractice: "The cue is placed, sized and chosen according to the reader. Operator cues sit in the working sightline; bystander cues are readable across a room and increasingly structural rather than electronic; fleet cues are aggregated onto a dashboard and verified before the work starts.",
     cases: [
+      // ===== W48/W49 ADDED 2026-12-08 — three cases: one bystander (an ordinary LED, so it supports the electronic half of the split), two operator.
+      { report: "Nikon Z70", at: "External tally", layer: "product-fact", reader: "bystander",
+        note: "A bright red light near the front of the body gives a visible recording signal to someone standing in front of the camera. It is an ordinary LED, so firmware owns it, and recording lights are not new to cameras (our reading). It sits on the electronic side of this theme inference, beside Samsung capture LED, not the structural side." },
+      { report: "ZSA Wireless Voyager", at: "Show what a key means now", layer: "product-fact", reader: "operator",
+        note: "The Keymapp app shows the active layout and a battery indicator for each half on the connected screen. The cue lives on the host screen, not on the keyboard — so it is a cue about the device, shown somewhere other than the device." },
+      { report: "Insta360 Ace Pro 3", at: "A flip-up screen plus a front window", layer: "product-fact", reader: "operator",
+        note: "A 1.46-inch front screen shows a live preview to the person being filmed. In vlogging that person is usually the operator, so it is an operator cue placed where the operator is, not a bystander cue — the report does not say who else is meant to read it." },
       // ===== KEYENCE BT-A800 ADDED 2026-11-26 (single report) — operator-reader case on a rugged handheld.
       { report: "KEYENCE BT-A800", at: "Status at a glance", layer: "product-fact", reader: "operator",
         note: "Three three-colour status LEDs plus speaker and vibration, confirmed by the specification. The report stops where it should: the images do not map every LED location, and it warns against confusing the feedback LEDs with the reader light — so which cue is which is a stated open question, not a finding." },
@@ -1469,8 +1601,8 @@ const THEMES = [
       // the theme, so it appears in `cases` instead. A report is judged claim by claim, not
       // admitted or rejected whole — the light audit lives on the OBSERVATIONS entry.
     ],
-    counts: { reports: 21, brands: 20, families: 21, events: 21,
-      note: "W46 adds three cases and costs this theme its perfect-independence property: Ring Robotics is a second Ring report, so eighteen reports are seventeen brands. W47 adds Teenage Engineering and Xiaomi, both new brands here, each on its own occasion — Teenage Engineering is a cited brand elsewhere (EP-35 is a NOT-supporting case on this theme, not a case), so it is new to the count. KEYENCE adds a further new brand as a single report. Still the widest-sourced theme in the set, with the one shared-parent discount." },
+    counts: { reports: 24, brands: 23, families: 24, events: 24,
+      note: "W46 adds three cases and costs this theme its perfect-independence property: Ring Robotics is a second Ring report, so eighteen reports are seventeen brands. W47 adds Teenage Engineering and Xiaomi, both new brands here, each on its own occasion — Teenage Engineering is a cited brand elsewhere (EP-35 is a NOT-supporting case on this theme, not a case), so it is new to the count. KEYENCE adds a further new brand as a single report, and W49 adds Nikon, ZSA and Insta360, all new here. Still the widest-sourced theme in the set, with the one shared-parent discount." },
     limits: "The three-reader split is OUR reading, not a distinction any report draws itself; no product in the corpus is described as designing different cues for different audiences deliberately. The bystander group is also the one most shaped by regulation and platform policy rather than design choice, which this corpus cannot separate. And none of these reports measures whether a cue is actually read correctly under workload — Sharpa's report raises the question as a caution, and Xiaomi's (W47) reports one reviewer finding the left-right cue easy to misread — one reviewer and one cue, still not a measurement.",
     zebraQuestions: [
       "Zebra's scan feedback is addressed almost entirely to the operator. Who else in a store or DC needs to read a device's state — the supervisor, the customer being scanned near, the person sharing the aisle with a robot — and is any cue currently aimed at them?",
@@ -1521,7 +1653,10 @@ const UNCLUSTERED = [
   // is the right outcome for the report itself.
   { report: "Arlo Video Doorbell (3rd Gen)", why: "The power path chosen at installation decides what the device is allowed to record. Feedback is the closest theme and still does not fit — a pre-event clip is a capability difference, not a cue aimed at anyone." },
   // ===== W47 2026-11-26 =====
-  { report: "Volkswagen ID. Polo GTI Clubsport Concept", why: "A show car with no working infotainment, so its cockpit cannot show which actions were kept physical. What the report does evidence is red used to mark the tow point, harness and grip edges — colour naming where a hand or a recovery action goes." }
+  { report: "Volkswagen ID. Polo GTI Clubsport Concept", why: "A show car with no working infotainment, so its cockpit cannot show which actions were kept physical. What the report does evidence is red used to mark the tow point, harness and grip edges — colour naming where a hand or a recovery action goes." },
+  // ===== W48/W49 2026-12-08 =====
+  { report: "Honda Alpha", why: "Its analytical cards cover a closed illuminated face, flat-floor packaging, a charging tray and an icon-tile home screen. The press-versus-read split it is framed around sits in the Key Takeaway and the apply cards, which cannot be cited, and the report itself calls keeping buttons settled practice." },
+  { report: "Bambu Lab S1", why: "A workflow argument — grip, scene presets and the scan-to-edit software path — that no theme here holds. The one control fact (a large start key under the screen) comes with no stated selection rule." }
 ];
 
 // ===== DESIGN BRIEFS — THE "I AM WORKING ON X" MODE ==========================================
@@ -2020,7 +2155,7 @@ const DOMAIN_TRENDS = {
     // relying on a wearable headset". There is no primary surface for compute to move off. It
     // remains correctly cited under "The Tether Is Part of the Product", which is about the cable
     // being designed rather than hidden — a claim its single routed USB-C cord does support.
-    evidence: ["Meta VR Glasses", "XREAL AURA"], heroOverride: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ManinOffice_V2.width-1300.png" },
+    evidence: ["Meta VR Glasses", "XREAL AURA", "PICO Space Pro"], heroOverride: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ManinOffice_V2.width-1300.png" },
     // HEADLINE SHORTENED 2026-11-16 — was 32 combined words against a 27-word ceiling (§7.7).
     { keyword: "The Tether Is Specified, Not Hidden", statement: "The cable left when compute moves off the device is designed as a named, replaceable part rather than hidden.", application: "Make the most-flexed cable on any worn or tethered Zebra system a standard, user-replaceable stock line rather than a captive assembly, and publish the routing — then track replacements instead of warranty returns.", evidence: ["XREAL AURA", "Sony ELF-MN1", "Meta VR Glasses"], heroOverride: "https://sony.scene7.com/is/image/sonyglobalsolutions/original_ELF-MN1_005?$jpMediumStaticMainImage$" },
     // HEADLINE SHORTENED 2026-11-16 — was 30 combined words against a 27-word ceiling (§7.7).
@@ -2099,7 +2234,7 @@ const DOMAIN_TRENDS = {
     // its cue keys, numbered keypad, varispeed dial and jog control carry playback without a phone, which is this
     // claim again on a second product from a brand already cited. The statement was widened from "switch or grip"
     // to include a dedicated key field because EP/BC–1's controls are neither. Two independent brands, not three.
-    { keyword: "A Physical Control Becomes the Primary Interface", statement: "An existing switch, grip or dedicated key field carries the full interface, replacing menu depth.", application: "Give a Zebra handheld's major mode changes a dedicated physical switch position, and ring its carry handle or grip with the controls a worker reaches for first — so lifting the device out of a holster is already most of the setup, without a menu to navigate.", evidence: ["Sigma fp2", "Teenage Engineering EP-35", "Teenage Engineering EP/BC–1"], heroOverride: "https://assets.teenage.engineering/_img/6ada1e46982c0e6e3c49faf7_4096.webp" },
+    { keyword: "A Physical Control Becomes the Primary Interface", statement: "An existing switch, grip or dedicated key field carries the full interface, replacing menu depth.", application: "Give a Zebra handheld's major mode changes a dedicated physical switch position, and ring its carry handle or grip with the controls a worker reaches for first — so lifting the device out of a holster is already most of the setup, without a menu to navigate.", evidence: ["Sigma fp2", "Teenage Engineering EP-35", "Teenage Engineering EP/BC–1", "Fujifilm X-T6", "Nikon Z70"], heroOverride: "https://assets.teenage.engineering/_img/6ada1e46982c0e6e3c49faf7_4096.webp" },
     { keyword: "Commitment Gets Its Own Step", statement: "An irreversible action is being separated from the capture that precedes it, with a preview placed deliberately in between so the costly step is chosen rather than triggered.", application: "Put an explicit review step in front of any Zebra action a worker cannot undo — a label printed, a pick confirmed, a shipment closed — and show what is about to be committed rather than only confirming afterwards that it happened.", evidence: ["instax mini Evo 2"], heroOverride: "https://asset.fujifilm.com/www/py/files/2026-10/b233641728c6fac08fb1a9232b216fd9/news_14132_06_en.jpg" },
     // FABRICATION REMOVED 2026-11-08 — "The Viewing Envelope Is a Published Dimension". This is
     // the SAME fabricated Sony specification that §4.12 recorded as removed on 2026-11-04. That

@@ -362,8 +362,8 @@ window.I18N_ZH = {
   "The Chassis Is a Mounting Platform": "機身本身就是一個安裝平台",
   "The body is being published as an attachment interface — threads, rails, pogo pins, clips — so accessories become product architecture.":
     "機身現在是一組對外公開的接附介面 —— 螺牙、導軌、pogo pin、卡扣 —— 配件因此變成產品架構的一部分。",
-  "Sigma covers the fp2 chassis in 1/4-20 threads, OPPO ships a factory Tilta rig where one mount accepts lens, light and fan, and Teenage Engineering's clips turn the case into a rack. Toyota scales the same idea to a vehicle: five Snowhunter concepts share one cargo, protection and access interface across different body sizes. The interface is documented, not left to third parties.":
-    "Sigma 在 fp2 機身上鋪滿 1/4-20 螺牙，OPPO 出原廠 Tilta 外掛架，一個接口同時吃鏡頭、燈和風扇，Teenage Engineering 的卡扣則把機殼變成一組機架。Toyota 把同一個想法放大到整台車，五台 Snowhunter 概念車不管車身多大，都共用同一套載物、防護和取用的接口。這套接口是原廠寫成文件的，不是丟給第三方自己想辦法。",
+  "Sigma covers the fp2 chassis in 1/4-20 threads, OPPO ships a factory Tilta rig where one mount accepts lens, light and fan, and Teenage Engineering's clips turn the case into a rack. Toyota scales the same idea to a vehicle: five Snowhunter concepts share one cargo, protection and access interface across different body sizes. The interface is documented, not left to third parties. Insta360's Ace Pro 3 (front lens mods) and ZSA's Wireless Voyager (clip-on pointing modules) apply the same idea at smaller scale.":
+    "Sigma 在 fp2 機身上鋪滿 1/4-20 螺牙，OPPO 出原廠 Tilta 外掛架，一個接口同時吃鏡頭、燈和風扇，Teenage Engineering 的卡扣則把機殼變成一組機架。Toyota 把同一個想法放大到整台車，五台 Snowhunter 概念車不管車身多大，都共用同一套載物、防護和取用的接口。這套接口是原廠寫成文件的，不是丟給第三方自己想辦法。Insta360 的 Ace Pro 3（前置鏡頭模組）和 ZSA 的 Wireless Voyager（夾式指向模組），則把同樣的想法用在更小的尺度上。",
 
   /* ---- W44 (26 Oct – 1 Nov 2026) --------------------------------------------------------
      Two new Top Signals, one new aesthetic trend, five new domain trends and the week's six
@@ -774,6 +774,28 @@ window.I18N_ZH = {
     "一台低跨點的通勤電動自行車，把車把操作、自動變速、可卸電池和模組化載物串在一起。",
   "A handheld computer with a three-camera head, thumb keys and a docking system, built so the optics, controls and fleet accessories work as one task loop.":
     "一台手持電腦，三鏡頭讀取頭、拇指按鍵與充電座整合在一起；讀取光學、操作鍵和機群配件，被設計成同一個作業流程。",
+  "A 264 g visor tethered to a 390 g compute puck by a 4.2 mm optical fibre makes the cable, strap and carrier the designed parts of a head-worn computer.":
+    "264 克的頭罩用一條 4.2 毫米的光纖連著 390 克的運算盒；纜線、頭帶和承載方式，成了這台頭戴電腦刻意設計的部分。",
+  "An action camera that changes role by changing hardware: a mechanical-aperture Leica lens, clip-on lens mods and a grip with dials, instead of menu modes.":
+    "一台靠換硬體、而不是切選單來換角色的運動相機：機械光圈的 Leica 鏡頭、夾式鏡頭模組，以及帶轉盤的握把。",
+  "The SLR silhouette stays and everything the thumb touches is rebuilt: recessed sub-dials, a locking drive dial and a machined-aluminium shutter button.":
+    "單眼相機的外型沒變，但手指碰得到的地方全部重做：內縮的副轉盤、可鎖定的驅動轉盤，以及鋁合金切削的快門鈕。",
+  "A compact dryer closes its handle into a D: a rear grip to dry, a front grip under the nozzle to aim, which turns holding into part of steering.":
+    "小巧的吹風機把握把合成一個 D 形：後握把負責吹乾，噴嘴下方的前握把負責控制方向，握持因此成了操控的一部分。",
+  "Honda keeps climate and seat-vent buttons under the vents, moves the selector to a column stalk and gives the screen tiles, so pressing and reading are separate.":
+    "Honda 把空調和座椅通風按鍵留在出風口下方，排檔移到方向盤柱的撥桿，螢幕則改用圖塊式介面，於是「按」和「看」被分開處理。",
+  "A new rotary selector, visible recording signals and configurable controls combine fast capture with a clearer physical path through still and video work.":
+    "新的旋轉選擇器、清楚的錄影訊號和可自訂的控制件，兼顧快速拍攝，也讓靜態與動態攝影之間的實體操作路徑更清楚。",
+  "A 710 g wireless scanner puts grip, controls and live feedback in one body, while scene presets and edit tools turn capture into a guided end-to-end workflow.":
+    "710 克的無線掃描器把握把、控制鍵和即時回饋放在同一個機身；場景預設和編輯工具，則把擷取變成一條有引導的完整流程。",
+  "A seven-position tool rack, enclosed material handling and a touchscreen workflow in a smaller desktop machine, exposing service and loading tradeoffs behind rapid material changes.":
+    "更小的桌上型機器裡裝了七個位置的工具架、封閉式耗材處理和觸控螢幕流程，也讓快速換料背後的維修與裝填取捨攤在眼前。",
+  "A split wireless keyboard combines adjustable posture, replaceable cells, attachable trackball and trackpad, and software-disclosed key states for a serviceable workstation ecosystem.":
+    "分體式無線鍵盤結合可調姿勢、可更換電池、可外接的軌跡球與觸控板，以及軟體會顯示的按鍵狀態，形成一套可維修的工作站生態。",
+  "The foldable shifts from pocket phone to wide workspace, using hinge structure, app continuity and optional camera and pen accessories to extend a single mobile device across tasks.":
+    "這支摺疊機從口袋手機變成寬螢幕工作空間，靠鉸鏈結構、跨裝置的應用接續，以及選配的相機與手寫筆配件，把單一行動裝置延伸到更多工作。",
+  "Boomy packages movement, vision, voice and an open programming path in a compact robot, with visible safety, battery and I/O details that make the hardware ecosystem part of the experience.":
+    "Boomy 把移動、視覺、語音和開放的程式路徑裝進一台小型機器人，看得見的安全、電池與 I/O 細節，讓硬體生態成為體驗的一部分。",
   "An existing switch, grip or dedicated key field carries the full interface, replacing menu depth.":
     "原本就有的撥桿、握把，或一整區專用按鍵，扛下了整個介面，取代層層選單。",
   "Give a Zebra handheld's major mode changes a dedicated physical switch position, and ring its carry handle or grip with the controls a worker reaches for first — so lifting the device out of a holster is already most of the setup, without a menu to navigate.":
@@ -1000,16 +1022,16 @@ window.I18N_ZH = {
     "<strong>貼著身體的那一塊，和承重的那一塊，現在是分開設計的兩個零件。</strong>",
 
   /* ---- limits (the caveat line under each theme) ----------------------- */
-  "Thirteen of nineteen are consumer or automotive, where a physical control is also a premium cue — some of this may be priced rather than reasoned.":
-    "十九個裡有十三個是消費性或汽車產品，在那裡一顆實體控制件同時也是高級感的來源 —— 其中有些恐怕是定價考量，不是設計推論。",
+  "Fifteen of twenty-one are consumer or automotive, where a physical control is also a premium cue — some of this may be priced rather than reasoned.":
+    "二十一個裡有十五個是消費性或汽車產品，在那裡一顆實體控制件同時也是高級感的來源 —— 其中有些恐怕是定價考量，不是設計推論。",
   "The three-reader split is our reading, not one any report draws. And none of them tests whether a cue is actually read correctly under workload.":
     "三種讀者的分法是我們自己的解讀，沒有任何一篇報告這樣分。而且沒有一篇測過：在工作壓力下，這個提示到底有沒有被正確讀懂。",
   "Eleven of thirteen are worn by choice for an hour or two. Nothing here is measured over a full shift, including the claim that geometry beats weight.":
     "十三個裡有十一個是自己願意戴、戴一兩個小時的產品。這裡沒有任何一項是用完整一個班次量出來的，包括「幾何比重量重要」這個說法。",
   "Defined service bays are category baseline for rugged and conferencing hardware, not a change — and EU repair law requires none of this to be visible.":
     "明確的維修艙在強固型與會議硬體這兩個品類本來就是基本盤，不是變化 —— 而且歐盟維修法規也沒有要求這些東西必須看得見。",
-  "Only four of the fourteen genuinely publish anything. The rest are proprietary mounts the maker alone supplies, which is an accessory business and decades old.":
-    "十四個裡只有四個真的公開了規格。其餘都是只有原廠供應的專屬支架，那是配件生意，而且已經做了幾十年。",
+  "Only four of the eighteen genuinely publish anything. The rest are proprietary mounts the maker alone supplies, which is an accessory business and decades old.":
+    "十八個裡只有四個真的公開了規格。其餘都是只有原廠供應的專屬支架，那是配件生意，而且已經做了幾十年。",
 
   /* ---- cases that do NOT support a theme ------------------------------- */
   "Exterior identity, proportion and a rear light signature. No interaction, service or posture argument.":
@@ -1553,8 +1575,8 @@ window.I18N_ZH = {
   "An outward-facing LED signals image capture — the cue is aimed at the person opposite, not the wearer. Weaker than Ring's moulded boundary or Meta's deleted camera: this one is electronic, so firmware still owns it.":
     "一顆朝外的 LED 指出正在拍攝 —— 這個提示是給對面的人看的，不是給配戴者。它比 Ring 模出來的界線或 Meta 整個拿掉相機都弱：這一個是電子的，韌體還握著它。",
 
-  "Thirteen of fifteen are worn by choice for an hour or two. Nothing here is measured over a full shift, including the claim that geometry beats weight.":
-    "十五個案例裡有十三個，是人自己願意戴上一兩個小時的產品。這裡沒有任何一項是量滿一整個班的，包括「幾何比重量重要」這個說法本身。",
+  "Seventeen of nineteen are consumer products used by choice, not under instruction for a full shift. Nothing here is measured over eight hours, including the claim that geometry beats weight.":
+    "十九個裡有十七個是人自己選擇使用的消費性產品，不是在指示下整個班都得用。這裡沒有任何一項是量滿八小時的，包括「幾何比重量重要」這個說法本身。",
 
   /* ---- W44/W45 遺留的缺譯，這次一併補完 ---------------------------------- */
 

@@ -2096,3 +2096,21 @@ Trade-off, stated plainly because it was the reason for the widening: at 1798px 
 
 **DEFECT I CAUSED, now fixed: the zh dictionary was broken between the W47 sync and this check.** In the W47 pass I edited `i18n.zh.js` with a PowerShell helper called without parentheses around the `+` expressions, so three entries (the `limitShort` strings for physical-controls, attachment and posture) were rewritten as stray lines starting with `+`. That is a syntax error: the whole Chinese dictionary failed to load, the 中 toggle translated nothing, and the browser console showed `Unexpected token '+'`. The earlier claim that the zh strings were updated was therefore wrong, and the `__i18nMissing()` lists I read afterwards (148, 54, 63 "missing" strings) were a symptom, not noise. The three entries were rebuilt with their updated counts (nineteen / fourteen / fifteen), `data.js`, `i18n.js` and `i18n.zh.js` all parse (`new Function` check) and, under 中, `__i18nMissing()` returns no prose of seven words or more apart from the "N reports: …" evidence lines. The staged copy had the same defect and was re-synced.
 **Lesson:** after any scripted edit of a `.js` file, parse it before reporting it done.
+
+## 2026-12-08 — W48 and W49 synced
+
+**Source.** `01_Weekly Report\W48` (5 reports) and `W49` (6 reports) copied to `weeks/W48/`, `weeks/W49/` with `referrerpolicy="no-referrer"` on every `<img>`; W49 index got the back link. Originals untouched. Claude's separate W49 production is not used — the site follows `01_Weekly Report`. Filler-sentence scan: 0 repeats in all 11 reports. All 198 unique image URLs load in the browser; no duplicate image within any report.
+
+**Dates** looked up externally (reports print none). Five of the eleven products are regional first launches (China/India/Japan etc.), so the date is the first announcement, not a global one.
+
+**WEEKS / totals.** 74 reports, 11 weekly releases, W39–W49. `PERIOD_LABEL` → 2026-12-06. Hero URLs checked against each report's first image (11/11).
+
+**THEMES.** now (reports/brands): physical controls 21/17, accessories 18/16, service access 12/11, posture 19/15, feedback 24/23 (the previous limitShort texts read nineteen, fourteen and fifteen cases for the first, second and fourth). All `at` fields point at analytical headings. `limitShort` rewritten for physical controls (fifteen of twenty-one), accessories (four of eighteen), posture (seventeen of nineteen) — the zh strings were replaced to match.
+- Claims I removed from my own draft after re-reading the reports: anything resting on the apply cards (Insta360 half-press lock, Mate X8 pen as a case), inference stated as report fact (Fujifilm "why", ZSA battery chemistry), Nikon rotary-selector location.
+
+**Signals merged, none created.** Newness test: nothing new in W48/W49 is unsayable three years ago. Chassis TOP_SIGNAL +Insta360 Ace Pro 3, +ZSA Wireless Voyager (evidence 7→9; the detail now says they apply the idea at smaller scale — neither publishes an interface, so the theme's weak point is unchanged). ai DOMAIN_TREND "Compute Moves Off the Primary Surface" +PICO Space Pro. Consumer DOMAIN_TREND "A Physical Control Becomes the Primary Interface" +Fujifilm X-T6, +Nikon Z70. Visible Sensing and Tether signals NOT extended.
+**UNCLUSTERED** +Honda Alpha (its press/read split lives in the Key Takeaway and apply cards, which cannot be cited), +Bambu Lab S1 (workflow argument no theme holds).
+
+**Flags for the user.** W49 is camera-heavy: three of six are cameras, four of six consumer (slate-diversity gate, W45 precedent). PICO lead figures (390 g puck, 4.2 mm fibre) are not in the report body; confirmed from an external source, not from the report. Reports not changed.
+
+**zh.** 11 new blurbs, three limitShort strings, Chassis detail. `__i18nMissing()` after the sync lists only product/event names (no prose). Parsed all three JS files after editing.
