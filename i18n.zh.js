@@ -379,8 +379,8 @@ window.I18N_ZH = {
   "The Tether Is Part of the Product": "那條線也是產品",
   "Move compute off the device and the cable gets designed, not hidden.":
     "運算搬出機身以後，那條線是要好好設計的，不是要藏起來的。",
-  "XREAL frames glasses, cable and compute puck together as one object and makes the lead a standard, user-replaceable USB-C part rather than a captive assembly. Sony routes a single USB-C cord behind a transparent plinth so power and video arrive without a visible harness. Meta's VR Glasses set the pattern a month earlier with a tethered puck.":
-    "XREAL 把眼鏡、線和運算盒當成同一件產品一起拍，而且那條線就是一般的 USB-C，使用者自己換得掉，不是拆不開的整組。Sony 讓一條 USB-C 從透明底座後面走，電源和影像都進來了，桌上卻看不到一團線。Meta 的 VR Glasses 早一個月就是這樣做的。",
+  "XREAL frames glasses, cable and compute puck together as one object and makes the lead a standard, user-replaceable USB-C part rather than a captive assembly. Sony routes a single USB-C cord behind a transparent plinth so power and video arrive without a visible harness. Meta's VR Glasses set the pattern a month earlier with a tethered puck. VITURE's Luma Cyber Ultra keeps tracking on the frame but joins the host through a detachable magnetic lead.":
+    "XREAL 把眼鏡、線和運算盒當成同一件產品一起拍，而且那條線就是一般的 USB-C，使用者自己換得掉，不是拆不開的整組。Sony 讓一條 USB-C 從透明底座後面走，電源和影像都進來了，桌上卻看不到一團線。Meta 的 VR Glasses 早一個月就是這樣做的。VITURE 的 Luma Cyber Ultra 把追蹤留在鏡框上，主機則用一條可拆的磁吸線連接。",
 
   "The Signature Shape Stopped Being Fixed": "招牌外形不再固定",
   "The outline a brand once held fixed as its signature is now spent on telling you which working mode is live.":
@@ -831,6 +831,57 @@ window.I18N_ZH = {
 
   "A workflow argument — grip, scene presets and the scan-to-edit software path — that no theme here holds. The one control fact (a large start key under the screen) comes with no stated selection rule.":
     "這是一個工作流程的論點 —— 握把、場景預設，以及從掃描到編輯的軟體路徑 —— 現有的主題都容納不了。唯一一項控制件的事實（螢幕下方的大型啟動鍵）也沒有交代為什麼這樣選。",
+  "A handheld blue-laser scanner becomes a field-to-desk inspection system through a battery grip, a detachable display, software review and model-specific fixtures.":
+    "手持藍光雷射掃描器，靠電池握把、可拆式螢幕、軟體檢視和各機型專用的治具，從現場一路接到桌面檢驗。",
+
+  "Gaze sensing in the nose pads, scene sensing at the front and a deliberate capture key on the temple make this eyewear a test of targeting, consent and recovery, not just camera resolution.":
+    "鼻墊裡有視線感測、鏡框前方有場景感測、鏡腳上有刻意設計的拍攝鍵，這副眼鏡考驗的是瞄準、同意和失誤復原，不只是相機解析度。",
+
+  "A shared robotaxi must identify itself, welcome the right rider and reset for the next one, through exterior light, window identity, rear controls and a cleanable cabin.":
+    "共乘機器人計程車必須自己表明身分、迎接對的乘客，並且為下一位乘客重置；靠的是車外燈光、車窗上的身分顯示、後座控制和好清潔的座艙。",
+
+  "XR glasses put spatial tracking, nine-level lens tint, display and audio on the frame while keeping the host connection a detachable lead.":
+    "XR 眼鏡把空間追蹤、九段鏡片濃度、顯示和音訊都放進鏡框，主機連接則維持成可拆的線。",
+
+  "Earbuds whose charging case becomes a visible, button-operated recording instrument, with a separate workspace where the audio becomes transcripts and tasks.":
+    "耳機的充電盒變成一個看得見、用按鍵操作的錄音器材，錄下的聲音再送進另一個工作區，變成逐字稿與待辦。",
+
+  "A four-seat gullwing GT concept stages mechanical entry, sculpted Blu Nettuno surfaces and an on-demand interface as one experience, with production feasibility unproven.":
+    "四座鷗翼 GT 概念車，把機械式進出、雕塑感的 Blu Nettuno 表面和隨需出現的介面當成同一個體驗；量產可行性則尚未證實。",
+
+  "Capture has its own key":
+    "拍攝有自己的專屬鍵",
+
+  "Controls divide by task":
+    "控制鍵依任務分工",
+
+  "Two buttons, two intentions":
+    "兩顆按鍵，兩種意圖",
+
+  "A hinge absorbs head width":
+    "鉸鏈吸收頭寬的差異",
+
+  "A broad temple carries function":
+    "寬大的鏡腳承載功能",
+
+  "The screen has its own mounting interface":
+    "螢幕有自己的安裝介面",
+
+  "The cable completes the silhouette":
+    "線材補完了整體輪廓",
+
+  "The screen can face the operator":
+    "螢幕可以轉向操作者",
+
+  "Initials meet the arriving rider":
+    "姓名縮寫迎接到來的乘客",
+
+  "The form invites deliberate use":
+    "這個形狀邀請人刻意地使用",
+
+  "A concept: its report calls the recessed screen an interaction hypothesis and says production feasibility is unproven. What it does evidence is body architecture — one door over two seat rows and separate luggage access — which no theme here holds.":
+    "這是一台概念車：報告自己把會縮進儀表板的螢幕稱為互動假設，也說量產可行性尚未證實。它真正有證據支持的是車身架構 —— 一扇門服務兩排座椅，行李另有取用口 —— 現有的主題都容納不了。",
+
   "An existing switch, grip or dedicated key field carries the full interface, replacing menu depth.":
     "原本就有的撥桿、握把，或一整區專用按鍵，扛下了整個介面，取代層層選單。",
   "Give a Zebra handheld's major mode changes a dedicated physical switch position, and ring its carry handle or grip with the controls a worker reaches for first — so lifting the device out of a holster is already most of the setup, without a menu to navigate.":
@@ -1057,8 +1108,8 @@ window.I18N_ZH = {
     "<strong>貼著身體的那一塊，和承重的那一塊，現在是分開設計的兩個零件。</strong>",
 
   /* ---- limits (the caveat line under each theme) ----------------------- */
-  "Fifteen of twenty-one are consumer or automotive, where a physical control is also a premium cue — some of this may be priced rather than reasoned.":
-    "二十一個裡有十五個是消費性或汽車產品，在那裡一顆實體控制件同時也是高級感的來源 —— 其中有些恐怕是定價考量，不是設計推論。",
+  "Fifteen of twenty-four are filed as consumer or automotive and almost all the rest are consumer products too, where a physical control is also a premium cue — some of this may be priced rather than reasoned.":
+    "二十四個裡有十五個歸在消費性或汽車，其餘幾乎也都是消費性產品，在那裡一顆實體控制件同時也是高級感的來源 —— 其中有些恐怕是定價考量，不是設計推論。",
   "The three-reader split is our reading, not one any report draws. And none of them tests whether a cue is actually read correctly under workload.":
     "三種讀者的分法是我們自己的解讀，沒有任何一篇報告這樣分。而且沒有一篇測過：在工作壓力下，這個提示到底有沒有被正確讀懂。",
   "Eleven of thirteen are worn by choice for an hour or two. Nothing here is measured over a full shift, including the claim that geometry beats weight.":
@@ -1357,14 +1408,14 @@ window.I18N_ZH = {
   "Fifteen 2026 launches — from Ferrari's first EV to six Stellantis concept cars, Renault, Alpine and Tesla's Paris Motor Show reveals, Jetta's first EV sedan and Toyota's five tracked Snowhunter concepts at SEMA — converge on keeping tactile, locatable controls legible in digital cabins, while Citroën, FIAT and Toyota mark repair, reconfiguration and dirty-versus-clean boundaries right on the body, and both Jetta's three-trim platform and Toyota's five-vehicle equipment language show one system can scale across a whole range. W45 adds Singapore Airlines' next-generation cabins and two EICMA machines, which push the same question into transport interiors: where the mode change happens, and whether a setting follows the person. W46's Polestar Formula 2030 answers the first half directly — eight exchangeable physical controls on the console, and one tunnel-mounted mode shifter that moves the screen, the seat, the steering position and the steering feel together.":
     "2026 年有十五場發表講的其實是同一件事：數位座艙裡還是得留住摸得到、找得到的實體控制件。從 Ferrari 第一輛電動車、六輛 Stellantis 概念車、Renault、Alpine 和 Tesla 的巴黎車展亮相、Jetta 第一款電動轎車，到 Toyota 在 SEMA 推出的五台履帶式 Snowhunter，都是如此。Citroën、FIAT 和 Toyota 則乾脆把維修、重組、髒區與乾淨區的界線直接畫在車身上。Jetta 的三級距平台和 Toyota 橫跨五款車的裝備語言也證明，同一套系統撐得起一整條產品線。W45 加進新加坡航空的新一代客艙和 EICMA 的兩台車，把同一個問題推進到交通工具的內裝：模式究竟在哪裡被切換，一組設定會不會跟著人走。W46 的 Polestar Formula 2030 直接回答了前半段 —— 中控檯上八顆可以對調、可以重新指派的實體控制件，加上中央通道上一支模式撥桿，撥一次，螢幕、座椅、方向盤位置和轉向手感一起跟著換。",
 
-  "Ferrari, Tesla and the Stellantis concepts keep distinctly shaped controls for the actions that matter; Citroën and Toyota declare repair and dirty-versus-clean boundaries on the body; Yamaha keeps its riding-mode change a physical, unmistakable act, and Polestar makes one tunnel shifter carry a change the seat and steering feel as well as the screen. For Zebra: glove-test the control that carries a mode, make the impact boundary readable without a teardown, and keep mode changes something the hand performs rather than something a menu records.":
-    "Ferrari、Tesla 和那幾輛 Stellantis 概念車，都把形狀明確的控制件留給真正要緊的動作；Citroën 和 Toyota 把維修界線、髒區與乾淨區的界線直接標在車身上；Yamaha 讓換騎乘模式維持成一個實體、不可能搞錯的動作；Polestar 則讓中央通道上的一支撥桿，一次改掉的不只是螢幕，還有座椅和轉向手感。對 Zebra 來說：負責切換模式的那顆控制件要戴著手套實測，衝擊界線要在不拆機的情況下看得出來，而模式切換應該是手做出來的事，不是選單記下來的事。",
+  "Ferrari, Tesla and the Stellantis concepts keep distinctly shaped controls for the actions that matter; Citroën and Toyota declare repair and dirty-versus-clean boundaries on the body; Yamaha keeps its riding-mode change a physical, unmistakable act, and Polestar makes one tunnel shifter carry a change the seat and steering feel as well as the screen. Rivian's D2 shows the arriving rider's initials on the side glass, so a shared vehicle says who it is for before the door opens. For Zebra: glove-test the control that carries a mode, make the impact boundary readable without a teardown, and keep mode changes something the hand performs rather than something a menu records.":
+    "Ferrari、Tesla 和那幾輛 Stellantis 概念車，都把形狀明確的控制件留給真正要緊的動作；Citroën 和 Toyota 把維修界線、髒區與乾淨區的界線直接標在車身上；Yamaha 讓換騎乘模式維持成一個實體、不可能搞錯的動作；Polestar 則讓中央通道上的一支撥桿，一次改掉的不只是螢幕，還有座椅和轉向手感。Rivian 的 D2 在側窗玻璃上顯示正要上車那位乘客的姓名縮寫，讓共乘車輛在車門打開之前，就先說出它是為誰而來。對 Zebra 來說：負責切換模式的那顆控制件要戴著手套實測，衝擊界線要在不拆機的情況下看得出來，而模式切換應該是手做出來的事，不是選單記下來的事。",
 
   "Ray-Ban's audio and capture-enabled glasses, Meta's VR headset, Ring's camera family, XREAL's spatial displays and AURA eyewear, and Sony's wireless mic kit all treat sensing state, fit and point-of-use confirmation as explicit design problems — and increasingly treat the cable to an off-body compute pack as product architecture rather than a compromise. W46 adds two fixed-position cases: Samsung spreads one sensing platform across thirty frames that show the hardware instead of hiding it, and Arlo's doorbell makes the wired-or-battery decision the thing that determines what can be recorded at all.":
     "Ray-Ban 的音訊與拍攝眼鏡、Meta 的 VR 頭戴裝置、Ring 的相機家族、XREAL 的空間顯示器和 AURA 眼鏡，還有 Sony 的無線麥克風組，都把感測狀態、配戴貼合、使用當下的確認當成正式的設計題目在處理。而且愈來愈多產品把連到體外運算盒的那條線當成產品架構的一部分，不再當成妥協。W46 補進兩個「裝上去就不動」的案例：Samsung 把同一套感測平台鋪到三十款鏡框上，而且是把硬體露出來、不是藏起來；Arlo 的門鈴則讓「接線還是用電池」這個決定，直接決定它到底錄得到什麼。",
 
-  "Ray-Ban Meta and Ring pair a physical capture cue with swappable fit parts, Samsung puts an outward capture LED on a frame whose thick temple admits what it contains, XREAL and Sony show that fit calibration matters as much as the sensor, and AURA publishes the tether as a replaceable USB-C part rather than a captive assembly, while PICO's separate compute unit makes cable routing and a clear mode indicator essential. Arlo adds the installation-time version of the same honesty: the power path, not the model name, decides whether pre-event footage exists. For Zebra: a bystander-legible capture cue, fit measured at hour eight rather than at fitting, the most-flexed cable kept as a stock line, and capability differences stated at the first setup screen.":
-    "Ray-Ban Meta 和 Ring 把實體的拍攝提示和可更換的貼合零件綁在一起；Samsung 在鏡框外側放一顆拍攝指示燈，而那支加厚的鏡腳本來就不打算假裝自己是普通眼鏡；XREAL 和 Sony 證明貼合校正和感測器一樣重要；AURA 則把那條線列成可更換的 USB-C 標準件，不是焊死的一截；而 PICO 把運算放在獨立的單元裡，連帶讓線怎麼走、現在是哪種模式，都得講清楚。Arlo 把同一種誠實推到安裝那一刻：決定有沒有「事件前」畫面的是電源方式，不是型號。對 Zebra 來說：拍攝提示要連旁邊的人都讀得懂，貼合要量第八小時而不是試戴當下，彎折最兇的那條線要有常備料號，能力差異要在設定的第一個畫面就說清楚。",
+  "Ray-Ban Meta and Ring pair a physical capture cue with swappable fit parts, Samsung puts an outward capture LED on a frame whose thick temple admits what it contains, XREAL and Sony show that fit calibration matters as much as the sensor, and AURA publishes the tether as a replaceable USB-C part rather than a captive assembly, while PICO's separate compute unit makes cable routing and a clear mode indicator essential. Xiaomi ships two frame shapes and a hinge that absorbs head width, VITURE sets display alignment at the bridge with four pad sizes and joins the host by a detachable magnetic lead, and Revopoint's detachable screen shows scan coverage where the operator can read it. Arlo adds the installation-time version of the same honesty: the power path, not the model name, decides whether pre-event footage exists. For Zebra: a bystander-legible capture cue, fit measured at hour eight rather than at fitting, the most-flexed cable kept as a stock line, and capability differences stated at the first setup screen.":
+    "Ray-Ban Meta 和 Ring 把實體的拍攝提示和可更換的貼合零件綁在一起；Samsung 在鏡框外側放一顆拍攝指示燈，而那支加厚的鏡腳本來就不打算假裝自己是普通眼鏡；XREAL 和 Sony 證明貼合校正和感測器一樣重要；AURA 則把那條線列成可更換的 USB-C 標準件，不是焊死的一截；而 PICO 把運算放在獨立的單元裡，連帶讓線怎麼走、現在是哪種模式，都得講清楚。Xiaomi 出兩種鏡框形狀，鉸鏈還能吸收頭寬的差異；VITURE 在鼻樑處調整顯示對位，有四種鼻墊尺寸，主機則用可拆的磁吸線連接；Revopoint 的可拆式螢幕，讓掃描涵蓋範圍出現在操作者讀得到的位置。Arlo 把同一種誠實推到安裝那一刻：決定有沒有「事件前」畫面的是電源方式，不是型號。對 Zebra 來說：拍攝提示要連旁邊的人都讀得懂，貼合要量第八小時而不是試戴當下，彎折最兇的那條線要有常備料號，能力差異要在設定的第一個畫面就說清楚。",
 
   "ANYmal's credentialed door access, Sharpa's haptic manipulation hardware, Skydio's docked F10 drone, DJI's Matrice 5T and Signode's five-class AMR portfolio all push autonomy past capability — into identity, readiness, shared-space signalling and whether what the machine brought back can be acted on by someone else. W46 moves the same question onto the machine's own body: Ring's Rover turns a screen outward at the room it is patrolling, its Drone's dock covers the camera, and Apptronik's Apollo 2 gives task progress and battery state a fixed home on the chest.":
     "ANYmal 帶憑證的門禁、Sharpa 的觸覺操作硬體、Skydio 有停靠座的 F10、DJI 的 Matrice 5T，還有 Signode 五種車型的 AMR 產品線，都把自主性推過了「能不能做到」這一關，進到身分、就緒狀態、共用空間裡的示意，以及機器帶回來的東西下一個人能不能真的拿來用。W46 把同一個問題挪到機器自己的身體上：Ring 的 Rover 把螢幕朝外，對著它正在巡的那個空間；它的 Drone 停進座裡時相機被蓋住；Apptronik 的 Apollo 2 則把任務進度和電量固定放在胸口。",
@@ -1435,8 +1486,8 @@ window.I18N_ZH = {
 
   /* ---- 美學訊號 ---------------------------------------------------------- */
 
-  "Renault colour-codes cabin zones; Ferrari F80 marks the primary operator's seat. Signode makes AMR colour a configurable safety signal, Antigravity leaves the watch one colour cue, and Polestar spends a single measured yellow on the zone a hand reaches for.":
-    "Renault 用顏色分座艙區域；Ferrari F80 標出主駕駛的位置。Signode 讓 AMR 的顏色變成可以設定的安全訊號，Antigravity 只在手錶上留一個顏色提示，Polestar 則把一抹收斂的黃，用在手會伸過去的那一區。",
+  "Renault colour-codes cabin zones; Ferrari F80 marks the primary operator's seat. Signode makes AMR colour a configurable safety signal, Antigravity leaves the watch one colour cue, and Polestar spends a single measured yellow on the zone a hand reaches for. Rivian sets a Navi Blue accent on the D2's mirror region, which its report reads as marking the autonomy-specific zone.":
+    "Renault 用顏色分座艙區域；Ferrari F80 標出主駕駛的位置。Signode 讓 AMR 的顏色變成可以設定的安全訊號，Antigravity 只在手錶上留一個顏色提示，Polestar 則把一抹收斂的黃，用在手會伸過去的那一區。Rivian 在 D2 的後視鏡區域用了一抹 Navi Blue，報告的解讀是用它標出自動駕駛專屬的那一區。",
 
   /* ---- 各領域趨勢訊號 ---------------------------------------------------- */
 
@@ -1610,8 +1661,8 @@ window.I18N_ZH = {
   "An outward-facing LED signals image capture — the cue is aimed at the person opposite, not the wearer. Weaker than Ring's moulded boundary or Meta's deleted camera: this one is electronic, so firmware still owns it.":
     "一顆朝外的 LED 指出正在拍攝 —— 這個提示是給對面的人看的，不是給配戴者。它比 Ring 模出來的界線或 Meta 整個拿掉相機都弱：這一個是電子的，韌體還握著它。",
 
-  "Seventeen of nineteen are consumer products used by choice, not under instruction for a full shift. Nothing here is measured over eight hours, including the claim that geometry beats weight.":
-    "十九個裡有十七個是人自己選擇使用的消費性產品，不是在指示下整個班都得用。這裡沒有任何一項是量滿八小時的，包括「幾何比重量重要」這個說法本身。",
+  "Nineteen of twenty-one are consumer products used by choice, not under instruction for a full shift. Nothing here is measured over eight hours, including the claim that geometry beats weight.":
+    "二十一個裡有十九個是人自己選擇使用的消費性產品，不是在指示下整個班都得用。這裡沒有任何一項是量滿八小時的，包括「幾何比重量重要」這個說法本身。",
 
   /* ---- W44/W45 遺留的缺譯，這次一併補完 ---------------------------------- */
 
@@ -1636,8 +1687,8 @@ window.I18N_ZH = {
   "Amazfit's dual-solar watch, Logitech's Zone Vibe Pro headset and Antigravity's Watch and Ring Remotes treat power recovery, body contact and a hardware fallback as deliberate product decisions rather than specification lines. Aina's ring narrows a finger-worn interface to one action at a time and keeps the confirmation step explicit.":
     "Amazfit 的雙太陽能手錶、Logitech 的 Zone Vibe Pro 耳機，還有 Antigravity 的手錶與戒指遙控器，都把補電、身體接觸面和硬體備援當成刻意的產品決定在處理，而不是規格表上的幾行字。Aina 的戒指則把戴在手指上的介面收窄到一次一個動作，並且讓確認這一步維持明確。",
 
-  "Logitech splits the load-bearing structure from the soft contact band so each can be tuned alone, Amazfit makes power recovery continuous and readable in direct sun, and Aina narrows a finger-worn interface to one action at a time with the confirmation kept explicit. For Zebra: does one part currently do both jobs, do state cues survive the lighting workers actually stand in, and does every gesture path keep a gloved hardware fallback?":
-    "Logitech 把承重的結構和柔軟的接觸帶分開，讓兩邊可以各自調整；Amazfit 讓補電變成持續發生的事，而且在大太陽底下也讀得到；Aina 把戴在手指上的介面收窄到一次一個動作，確認這一步維持明確。對 Zebra 來說要問三件事：現在是不是同一個零件在扛這兩個工作？狀態提示在作業人員真正站著的那種光線下還讀得到嗎？每一條手勢路徑，是不是都還留著戴手套也能用的硬體備援？",
+  "Logitech splits the load-bearing structure from the soft contact band so each can be tuned alone, Amazfit makes power recovery continuous and readable in direct sun, and Aina narrows a finger-worn interface to one action at a time with the confirmation kept explicit, and Nothing gives its earbud case separate Talk and Record buttons so that capture is a physical act rather than an app command. For Zebra: does one part currently do both jobs, do state cues survive the lighting workers actually stand in, and does every gesture path keep a gloved hardware fallback?":
+    "Logitech 把承重的結構和柔軟的接觸帶分開，讓兩邊可以各自調整；Amazfit 讓補電變成持續發生的事，而且在大太陽底下也讀得到；Aina 把戴在手指上的介面收窄到一次一個動作，確認這一步維持明確；Nothing 則在耳機充電盒上放了獨立的 Talk 和 Record 按鍵，讓錄音是一個實體動作，而不是 app 裡的一道指令。對 Zebra 來說要問三件事：現在是不是同一個零件在扛這兩個工作？狀態提示在作業人員真正站著的那種光線下還讀得到嗎？每一條手勢路徑，是不是都還留著戴手套也能用的硬體備援？",
 
   "Galaxy Tab, Kindle and OPPO treat attachment and control placement as decisions the maker owns, Turtle Beach lets the outline declare which input mode is live, motorola designs finish, camera architecture and grip as one system so the surface says where the hand belongs, and Huawei's Mate X8 treats the folded and open states as two primary working surfaces, with a camera grip as an optional accessory. For Zebra: glove-test the control layout, design in-hand and docked as separate targets, and check a refined finish still tells a gloved hand where to hold.":
     "Galaxy Tab、Kindle 和 OPPO 把「配件怎麼接、控制件放哪裡」當成原廠自己該負責的決定；Turtle Beach 讓外形輪廓直接說出目前是哪一種輸入模式；motorola 則把表面處理、相機架構和握持當成同一套系統設計，讓表面自己說出手該放哪裡；Huawei 的 Mate X8 則把闔起和展開都當成主要的工作表面，相機握把只是選配配件。對 Zebra 來說：控制件配置要戴著手套實測，手持和放在座上要當成兩個分開的設計目標，並且確認講究的表面處理，對戴著手套的手仍然指得出該握哪裡。",
